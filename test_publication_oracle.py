@@ -91,7 +91,7 @@ class PublicationTest(unittest.TestCase):
 
     def test_revalidation_conserve_ancienne_reponse(self):
         issue = {'number': 5, 'body': '<!-- ORACLE_DATA {"question_exemple":"Question ?", "reponse":"Nouvelle", "extrait_regle":"E", "sources":["S"], "remplace_id":"q"} -->'}
-        ancien = {'id':'q', 'categorie':'charge', 'question_exemple':'Question ?', 'reponse':'Ancienne'}
+        ancien = {'id':'q', 'categorie':'charge', 'question_exemple':'Question ?', 'reponse':'Ancienne', 'mots_cles':['synonyme']}
         source = {'id':'r', 'categorie':'regle_generale', 'document':'doc', 'section':'1', 'titre':'titre', 'texte':'texte'}
         with tempfile.TemporaryDirectory(dir=os.getcwd()) as temp:
             fichier = Path(temp) / 'catalogue.json'
@@ -107,6 +107,7 @@ class PublicationTest(unittest.TestCase):
             fiche = json.loads(fichier.read_text(encoding='utf-8'))['oracleRegles'][0]
             self.assertEqual(fiche['reponse'], 'Nouvelle')
             self.assertEqual(fiche['historique_validations'][0], ancien)
+            self.assertIn('synonyme', fiche['mots_cles'])
             self.assertIn('r', fiche['trace_validation']['sources'])
 
     def test_remplacement_non_confirme_ne_publie_pas(self):
