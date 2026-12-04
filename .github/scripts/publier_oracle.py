@@ -190,6 +190,10 @@ def main():
         if ancien is not None and not isinstance(ancien.get("historique_validations", []), list):
             print(f"Issue #{issue['number']} ignorée : historique invalide, vérification humaine nécessaire.")
             continue
+        if ancien is not None and (not isinstance(ancien.get("mots_cles", []), list) or
+                                   any(not isinstance(mot, str) for mot in ancien.get("mots_cles", []))):
+            print(f"Issue #{issue['number']} ignorée : mots-clés existants invalides.")
+            continue
         if question in questions_existantes and ancien is None:
             print(f"Issue #{issue['number']} ignorée : question déjà publiée, vérification humaine nécessaire.")
             continue
@@ -212,11 +216,15 @@ def main():
         ids_existants.add(nouvel_id)
         questions_existantes.add(question)
 
+        mots_cles = list(ancien.get("mots_cles", [])) if ancien else []
+        for mot in donnees.get("mots_cles", []):
+            if mot not in mots_cles and len(mots_cles) < MAX_MOTS_CLES:
+                mots_cles.append(mot)
         fiche = {
             "id": nouvel_id,
             "categorie": ancien.get("categorie", "communaute") if ancien else "communaute",
-            "mots_cles": donnees.get("mots_cles", []),
-            "question_exemple": donnees["question_exemple"],
+            "mots_cles": mots_cles,
+            "question_exemple": ancien["question_exemple"] if ancien else donnees["question_exemple"],
             "reponse": donnees.get("reponse", ""),
             "extrait_regle": donnees.get("extrait_regle", ""),
             "sources": donnees.get("sources", []),
