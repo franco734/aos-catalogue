@@ -179,6 +179,10 @@ def main():
             continue
 
         question = question_normalisee(donnees["question_exemple"])
+        demande_remplacement = donnees.get("remplace_id")
+        if demande_remplacement and demande_remplacement != remplacer_id:
+            print(f"Issue #{issue['number']} ignorée : renseigner l'identifiant de remplacement indiqué dans la proposition.")
+            continue
         ancien = next((e for e in catalogue["oracleRegles"] if e.get("id") == remplacer_id), None) if remplacer_id else None
         if remplacer_id and (ancien is None or question_normalisee(ancien.get("question_exemple", "")) != question):
             print(f"Issue #{issue['number']} ignorée : réponse à remplacer absente ou question différente.")

@@ -82,7 +82,7 @@ class PublicationTest(unittest.TestCase):
                 commande.assert_not_called()
 
     def test_revalidation_conserve_ancienne_reponse(self):
-        issue = {'number': 5, 'body': '<!-- ORACLE_DATA {"question_exemple":"Question ?", "reponse":"Nouvelle", "extrait_regle":"E", "sources":["S"]} -->'}
+        issue = {'number': 5, 'body': '<!-- ORACLE_DATA {"question_exemple":"Question ?", "reponse":"Nouvelle", "extrait_regle":"E", "sources":["S"], "remplace_id":"q"} -->'}
         ancien = {'id':'q', 'categorie':'charge', 'question_exemple':'Question ?', 'reponse':'Ancienne'}
         source = {'id':'r', 'categorie':'regle_generale', 'document':'doc', 'section':'1', 'titre':'titre', 'texte':'texte'}
         with tempfile.TemporaryDirectory(dir=os.getcwd()) as temp:
@@ -100,6 +100,21 @@ class PublicationTest(unittest.TestCase):
             self.assertEqual(fiche['reponse'], 'Nouvelle')
             self.assertEqual(fiche['historique_validations'][0], ancien)
             self.assertIn('r', fiche['trace_validation']['sources'])
+
+    def test_remplacement_non_confirme_ne_publie_pas(self):
+        issue = {'number': 5, 'body': '<!-- ORACLE_DATA {"question_exemple":"Question ?", "reponse":"R", "extrait_regle":"E", "sources":["S"], "remplace_id":"q"} -->'}
+        with tempfile.TemporaryDirectory(dir=os.getcwd()) as temp:
+            fichier = Path(temp) / 'catalogue.json'
+            fichier.write_text(json.dumps({'oracleRegles':[{'id':'q', 'question_exemple':'Question ?'}], 'reglesCorpus':[]}), encoding='utf-8')
+            with patch.dict(os.environ, {'ORACLE_REMPLACER':'', 'ORACLE_SOURCES':''}), \
+                 patch.object(publier, 'FICHIER_CATALOGUE', str(fichier)), \
+                 patch.object(publier, 'lister_issues_approuvees', return_value=[issue]), \
+                 patch.object(publier, 'fermer_issue') as fermer, \
+                 patch.object(publier.subprocess, 'run') as commande, \
+                 contextlib.redirect_stdout(io.StringIO()):
+                publier.main()
+                fermer.assert_not_called()
+                commande.assert_not_called()
 
 
 if __name__ == '__main__': unittest.main()
