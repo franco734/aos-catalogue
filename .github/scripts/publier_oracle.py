@@ -187,6 +187,9 @@ def main():
         if remplacer_id and (ancien is None or question_normalisee(ancien.get("question_exemple", "")) != question):
             print(f"Issue #{issue['number']} ignorée : réponse à remplacer absente ou question différente.")
             continue
+        if ancien is not None and not isinstance(ancien.get("historique_validations", []), list):
+            print(f"Issue #{issue['number']} ignorée : historique invalide, vérification humaine nécessaire.")
+            continue
         if question in questions_existantes and ancien is None:
             print(f"Issue #{issue['number']} ignorée : question déjà publiée, vérification humaine nécessaire.")
             continue
