@@ -26,6 +26,7 @@ import re
 import subprocess
 import unicodedata
 import urllib.request
+from oracle_traces import creer_trace
 
 GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
 REPO = os.environ["GITHUB_REPOSITORY"]  # "owner/repo"
@@ -163,6 +164,7 @@ def main():
                            for e in catalogue["oracleRegles"]}
 
     numeros_a_fermer = []
+    remplacer_id = os.environ.get("ORACLE_REMPLACER", "").strip()
     for issue in issues:
         donnees = decoder_issue(issue.get("body") or "")
         if not donnees or not donnees.get("question_exemple"):
@@ -177,8 +179,19 @@ def main():
             continue
 
         question = question_normalisee(donnees["question_exemple"])
-        if question in questions_existantes:
+        ancien = next((e for e in catalogue["oracleRegles"] if e.get("id") == remplacer_id), None) if remplacer_id else None
+        if remplacer_id and (ancien is None or question_normalisee(ancien.get("question_exemple", "")) != question):
+            print(f"Issue #{issue['number']} ignorée : réponse à remplacer absente ou question différente.")
+            continue
+        if question in questions_existantes and ancien is None:
             print(f"Issue #{issue['number']} ignorée : question déjà publiée, vérification humaine nécessaire.")
+            continue
+
+        ids_sources = [ident.strip() for ident in os.environ.get("ORACLE_SOURCES", "").split(",") if ident.strip()]
+        try:
+            trace = creer_trace(catalogue["reglesCorpus"], ids_sources)
+        except (KeyError, TypeError, ValueError) as erreur:
+            print(f"Issue #{issue['number']} REFUSÉE : sources vérifiées invalides ({erreur}).")
             continue
 
         if len(numeros_a_fermer) >= MAX_FICHES_PAR_RUN:
@@ -188,19 +201,28 @@ def main():
 
         print(apercu(issue["number"], donnees))
 
-        nouvel_id = id_unique(slug(donnees["question_exemple"]), ids_existants)
+        nouvel_id = ancien["id"] if ancien else id_unique(slug(donnees["question_exemple"]), ids_existants)
         ids_existants.add(nouvel_id)
         questions_existantes.add(question)
 
-        catalogue["oracleRegles"].append({
+        fiche = {
             "id": nouvel_id,
-            "categorie": "communaute",
+            "categorie": ancien.get("categorie", "communaute") if ancien else "communaute",
             "mots_cles": donnees.get("mots_cles", []),
             "question_exemple": donnees["question_exemple"],
             "reponse": donnees.get("reponse", ""),
             "extrait_regle": donnees.get("extrait_regle", ""),
             "sources": donnees.get("sources", []),
-        })
+            "trace_validation": trace,
+        }
+        if ancien:
+            copie = dict(ancien)
+            historique = list(copie.pop("historique_validations", []))
+            historique.append(copie)
+            fiche["historique_validations"] = historique
+            catalogue["oracleRegles"][catalogue["oracleRegles"].index(ancien)] = fiche
+        else:
+            catalogue["oracleRegles"].append(fiche)
         numeros_a_fermer.append(issue["number"])
         print(f"Issue #{issue['number']} → fiche '{nouvel_id}' ajoutée.")
 
