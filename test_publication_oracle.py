@@ -124,5 +124,22 @@ class PublicationTest(unittest.TestCase):
                 fermer.assert_not_called()
                 commande.assert_not_called()
 
+    def test_historique_invalide_bloque_sans_perte(self):
+        issue = {'number': 5, 'body': '<!-- ORACLE_DATA {"question_exemple":"Question ?", "reponse":"R", "extrait_regle":"E", "sources":["S"], "remplace_id":"q"} -->'}
+        ancien = {'id':'q', 'question_exemple':'Question ?', 'historique_validations':'invalide'}
+        with tempfile.TemporaryDirectory(dir=os.getcwd()) as temp:
+            fichier = Path(temp) / 'catalogue.json'
+            fichier.write_text(json.dumps({'oracleRegles':[ancien], 'reglesCorpus':[]}), encoding='utf-8')
+            with patch.dict(os.environ, {'ORACLE_REMPLACER':'q', 'ORACLE_SOURCES':''}), \
+                 patch.object(publier, 'FICHIER_CATALOGUE', str(fichier)), \
+                 patch.object(publier, 'lister_issues_approuvees', return_value=[issue]), \
+                 patch.object(publier, 'fermer_issue') as fermer, \
+                 patch.object(publier.subprocess, 'run') as commande, \
+                 contextlib.redirect_stdout(io.StringIO()):
+                publier.main()
+                fermer.assert_not_called()
+                commande.assert_not_called()
+            self.assertEqual(json.loads(fichier.read_text(encoding='utf-8'))['oracleRegles'][0], ancien)
+
 
 if __name__ == '__main__': unittest.main()
