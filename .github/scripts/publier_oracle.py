@@ -65,8 +65,14 @@ def requete(url, method="GET", body=None):
 
 
 def lister_issues_approuvees():
-    url = f"{API_BASE}/issues?state=open&labels={LABEL_APPROUVE}&per_page=50"
-    return requete(url)
+    numero = os.environ.get("ORACLE_ISSUE", "")
+    if not numero.isascii() or not numero.isdigit() or int(numero) < 1:
+        raise ValueError("Numéro de réponse approuvée obligatoire")
+    issue = requete(f"{API_BASE}/issues/{int(numero)}")
+    if (issue.get("state") != "open" or issue.get("pull_request") or
+            not any(label.get("name") == LABEL_APPROUVE for label in issue.get("labels", []))):
+        raise ValueError("Cette issue n'est pas une réponse ouverte approuvée")
+    return [issue]
 
 
 def fermer_issue(numero):
@@ -94,6 +100,8 @@ def refus_eventuel(donnees):
             return f"champ '{champ}' n'est pas du texte"
         if len(valeur) > maximum:
             return f"champ '{champ}' trop long ({len(valeur)} > {maximum} caractères)"
+        if not valeur.strip():
+            return f"champ '{champ}' vide"
 
     for champ, maximum in (("sources", MAX_SOURCES), ("mots_cles", MAX_MOTS_CLES)):
         valeur = donnees.get(champ) or []
@@ -103,6 +111,8 @@ def refus_eventuel(donnees):
             return f"champ '{champ}' trop fourni ({len(valeur)} > {maximum} entrées)"
         if any(not isinstance(x, str) for x in valeur):
             return f"champ '{champ}' contient autre chose que du texte"
+        if champ == "sources" and (not valeur or any(not x.strip() for x in valeur)):
+            return "sources absentes ou vides"
 
     return None
 
@@ -125,6 +135,11 @@ def slug(texte):
     return normalise[:60] or "question"
 
 
+def question_normalisee(texte):
+    normalise = unicodedata.normalize("NFKD", texte).casefold()
+    return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in normalise if not unicodedata.combining(c))))
+
+
 def id_unique(base, ids_existants):
     if base not in ids_existants:
         return base
@@ -144,6 +159,8 @@ def main():
         catalogue = json.load(f)
     catalogue.setdefault("oracleRegles", [])
     ids_existants = {e["id"] for e in catalogue["oracleRegles"]}
+    questions_existantes = {question_normalisee(e.get("question_exemple", ""))
+                           for e in catalogue["oracleRegles"]}
 
     numeros_a_fermer = []
     for issue in issues:
@@ -159,6 +176,11 @@ def main():
                   f"Elle reste ouverte — à examiner à la main.")
             continue
 
+        question = question_normalisee(donnees["question_exemple"])
+        if question in questions_existantes:
+            print(f"Issue #{issue['number']} ignorée : question déjà publiée, vérification humaine nécessaire.")
+            continue
+
         if len(numeros_a_fermer) >= MAX_FICHES_PAR_RUN:
             print(f"Limite de {MAX_FICHES_PAR_RUN} fiches par passage atteinte — "
                   f"le reste sera publié au prochain déclenchement.")
@@ -168,6 +190,7 @@ def main():
 
         nouvel_id = id_unique(slug(donnees["question_exemple"]), ids_existants)
         ids_existants.add(nouvel_id)
+        questions_existantes.add(question)
 
         catalogue["oracleRegles"].append({
             "id": nouvel_id,
@@ -196,9 +219,9 @@ def main():
         ["git", "commit", "-m",
          f"Oracle : {len(numeros_a_fermer)} fiche(s) publiée(s) automatiquement"])
     if resultat.returncode == 0:
-        subprocess.run(["git", "push"], check=True)
+        subprocess.run(["git", "push", "origin", "HEAD:refs/heads/update-aos-novembre-2026"], check=True)
     else:
-        print("Rien à committer (catalogue.json identique).")
+        raise RuntimeError("Commit impossible : aucune issue ne sera fermée")
 
     for numero in numeros_a_fermer:
         fermer_issue(numero)
