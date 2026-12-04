@@ -17,7 +17,12 @@ name: Publier les réponses Oracle approuvées
 # peut. La relecture humaine est donc garantie par construction, et non
 # par convention.
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: 'Numéro de la réponse approuvée et relue'
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -28,8 +33,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: update-aos-novembre-2026
 
       - name: Publier les fiches Oracle approuvées
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ORACLE_ISSUE: ${{ inputs.issue }}
         run: python3 .github/scripts/publier_oracle.py
