@@ -19,6 +19,14 @@ spec.loader.exec_module(publier)
 
 
 class PublicationTest(unittest.TestCase):
+    def test_traces_publiees_correspondent_aux_sources(self):
+        from oracle_traces import creer_trace
+        data = json.loads(Path('catalogue.json').read_text(encoding='utf-8'))
+        for fiche in data['oracleRegles']:
+            trace = fiche.get('trace_validation')
+            self.assertIsNotNone(trace, fiche['id'])
+            self.assertEqual(trace, creer_trace(data['reglesCorpus'], list(trace['sources'])))
+
     def test_trace_reference_et_source_absente(self):
         from oracle_traces import creer_trace
         source = {'id':'a', 'categorie':'regle_generale', 'document':'', 'section':'', 'titre':'', 'texte':'texte'}

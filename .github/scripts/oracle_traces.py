@@ -21,4 +21,6 @@ def creer_trace(corpus, ids):
     sources = {ident: empreinte(index[ident]) for ident in ids}
     contexte = {ident: empreinte(source) for ident, source in index.items()
                 if source.get('categorie') in ('erratum_officiel', 'faq_communautaire')}
-    return {'sources': sources, 'contexteFAQ': contexte}
+    inventaire = '\n'.join(sorted(f'{ident}:{empreinte(source)}' for ident, source in index.items()))
+    version = hashlib.sha256(inventaire.encode('utf-8')).hexdigest()
+    return {'sources': sources, 'contexteFAQ': contexte, 'version_corpus': version}
