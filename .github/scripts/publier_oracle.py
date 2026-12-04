@@ -204,6 +204,13 @@ def main():
         except (KeyError, TypeError, ValueError) as erreur:
             print(f"Issue #{issue['number']} REFUSÉE : sources vérifiées invalides ({erreur}).")
             continue
+        index_sources = {source["id"]: source for source in catalogue["reglesCorpus"]}
+        passages = [texte.strip() for texte in donnees["extrait_regle"].split("\n\n---\n\n")]
+        textes_sources = [index_sources[ident]["texte"] for ident in ids_sources]
+        if (any(not passage or not any(passage in texte for texte in textes_sources) for passage in passages)
+                or any(not any(passage in texte for passage in passages) for texte in textes_sources)):
+            print(f"Issue #{issue['number']} REFUSÉE : citations et sources sélectionnées ne correspondent pas.")
+            continue
 
         if len(numeros_a_fermer) >= MAX_FICHES_PAR_RUN:
             print(f"Limite de {MAX_FICHES_PAR_RUN} fiches par passage atteinte — "
