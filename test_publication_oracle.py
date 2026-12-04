@@ -1,4 +1,6 @@
 import importlib.util
+import contextlib
+import io
 import os
 import json
 import tempfile
@@ -52,7 +54,7 @@ class PublicationTest(unittest.TestCase):
                  patch.object(publier, 'lister_issues_approuvees', return_value=[issue]), \
                  patch.object(publier, 'fermer_issue') as fermer, \
                  patch.object(publier.subprocess, 'run', side_effect=commande):
-                with self.assertRaises(RuntimeError): publier.main()
+                with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(RuntimeError): publier.main()
                 fermer.assert_not_called()
 
     def test_doublon_ne_publie_pas_et_ne_ferme_pas(self):
@@ -64,7 +66,7 @@ class PublicationTest(unittest.TestCase):
                  patch.object(publier, 'lister_issues_approuvees', return_value=[issue]), \
                  patch.object(publier, 'fermer_issue') as fermer, \
                  patch.object(publier.subprocess, 'run') as commande:
-                publier.main()
+                with contextlib.redirect_stdout(io.StringIO()): publier.main()
                 fermer.assert_not_called()
                 commande.assert_not_called()
 
