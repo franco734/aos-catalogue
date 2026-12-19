@@ -9895,24 +9895,6 @@
     },
     {
       "type": "rules",
-      "id": "c83a-4a23-6dc5-fb68|heroic_trait|Castelite Veterans|Cosmopolitan Leader",
-      "nom": "Cosmopolitan Leader",
-      "factions": [
-        "Cities of Sigmar"
-      ],
-      "faction_ids": [
-        "c83a-4a23-6dc5-fb68"
-      ],
-      "universel": false,
-      "champ": "points",
-      "avant": 20,
-      "apres": 0,
-      "ecart_points": -20,
-      "source_officielle": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf#page=7",
-      "justification": "Correction d'un écart antérieur au différentiel AoS Data."
-    },
-    {
-      "type": "rules",
       "id": "6887-883c-79f3-9f8",
       "nom": "Tinderbox Charge",
       "factions": [
