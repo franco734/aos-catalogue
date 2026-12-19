@@ -4210,7 +4210,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Shoot in Combat, Anti-**^^WAR MACHINE^^** (+1 Rend)"
-      }
+      },
+      "profil_nom": "Burning Breath",
+      "profil_type": "ranged"
     },
     {
       "type": "weapons",
@@ -4234,7 +4236,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Anti-**^^WAR MACHINE^^** (+1 Rend)"
-      }
+      },
+      "profil_nom": "Flaming Maw",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4258,7 +4262,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "-"
-      }
+      },
+      "profil_nom": "Swarming Bites",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4282,7 +4288,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Charge (+1 Damage)"
-      }
+      },
+      "profil_nom": "Gnashing Jaws",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4324,6 +4332,8 @@
         "damage_avg": 1.0,
         "ability": "Anti-**^^Hero^^** (+1 Rend)"
       },
+      "profil_nom": "Reaper's Blades",
+      "profil_type": "melee",
       "source_profil": "f487-dc2c-08c1-58fa"
     },
     {
@@ -4348,7 +4358,9 @@
         "damage_raw": "3",
         "damage_avg": 3.0,
         "ability": "Anti-**^^Manifestation^^** (+1 Rend)"
-      }
+      },
+      "profil_nom": "Amberbone Claws and Fangs",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4372,7 +4384,9 @@
         "damage_raw": "D3",
         "damage_avg": 2.0,
         "ability": "-"
-      }
+      },
+      "profil_nom": "Tendrils of Light and Shadow",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4396,7 +4410,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Crit (Mortal)"
-      }
+      },
+      "profil_nom": "Transmuting Rays",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4438,6 +4454,8 @@
         "damage_avg": 1.0,
         "ability": "Anti-**^^Hero^^** (+1 Rend)"
       },
+      "profil_nom": "Reaper's Blades",
+      "profil_type": "melee",
       "source_profil": "4a20-f116-cf12-3dd5"
     },
     {
@@ -4462,7 +4480,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "-"
-      }
+      },
+      "profil_nom": "Deathly Touch",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4486,7 +4506,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Anti-**^^INFANTRY^^** (+1 Rend), Shoot in Combat"
-      }
+      },
+      "profil_nom": "Scream of Terror",
+      "profil_type": "ranged"
     },
     {
       "type": "weapons",
@@ -4510,7 +4532,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Crit (2 Hits)"
-      }
+      },
+      "profil_nom": "Lashing Tendrils of Energy",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4534,7 +4558,9 @@
         "damage_raw": "D3",
         "damage_avg": 2.0,
         "ability": "Crit (2 Hits)"
-      }
+      },
+      "profil_nom": "Scything Oar",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4558,7 +4584,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Crit (Mortal)"
-      }
+      },
+      "profil_nom": "Quicksilver Blades",
+      "profil_type": "melee"
     },
     {
       "type": "weapons",
@@ -4582,7 +4610,9 @@
         "damage_raw": "1",
         "damage_avg": 1.0,
         "ability": "Charge (+1 Damage)"
-      }
+      },
+      "profil_nom": "Spectral Riptide",
+      "profil_type": "melee"
     },
     {
       "type": "abilities",
@@ -4603,7 +4633,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Fuelled by Fury",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -4618,7 +4650,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If this unit charged this turn, it has **^^Strike-first^^** for the rest of the turn.",
-      "apres": "If this unit charged this turn, it has has **^^Strike-first^^** for the rest of the turn."
+      "apres": "If this unit charged this turn, it has has **^^Strike-first^^** for the rest of the turn.",
+      "profil_nom": "Frazzleburned Scrap",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4633,7 +4667,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "While this terrain feature has a Shouty Boss:\n• The Shouty Boss cannot use **^^Move^^** abilities.\n• Instead of measuring range or visibility to the Shouty Boss, measure to this terrain feature instead.\n• All attacks that would target the Shouty Boss target this terrain feature instead.\n• If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3\" of this terrain feature and not in combat. That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain.",
-      "apres": "While this terrain feature has a Shouty Boss:\n• The Shouty Boss cannot use **^^Move^^** abilities.\n• Instead of measuring range or visibility to and from the Shouty Boss, measure to and from this terrain feature instead.\n• All attacks that would target the Shouty Boss target this terrain feature instead.\n• If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3\" of this terrain feature and not in combat.That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain."
+      "apres": "While this terrain feature has a Shouty Boss:\n• The Shouty Boss cannot use **^^Move^^** abilities.\n• Instead of measuring range or visibility to and from the Shouty Boss, measure to and from this terrain feature instead.\n• All attacks that would target the Shouty Boss target this terrain feature instead.\n• If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3\" of this terrain feature and not in combat.That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain.",
+      "profil_nom": "Man da Tower!",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -4654,7 +4690,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Bounteous Healing",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4675,7 +4713,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Restored Vigour",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4690,7 +4730,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to save rolls for friendly **^^Daughters of Khaine Infantry^^** units while they are wholly within 12\" of this unit.",
-      "apres": "Add 1 to save rolls for visible friendly **^^Daughters of Khaine Infantry^^** units while they are wholly within 12\" of this unit."
+      "apres": "Add 1 to save rolls for visible friendly **^^Daughters of Khaine Infantry^^** units while they are wholly within 12\" of this unit.",
+      "profil_nom": "Consecrated Revulsion",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -4726,6 +4768,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "'Neh Neh Na-Neh Neh! Can't Catch Me!'",
+      "profil_type": "Ability (Activated)",
       "source_profil": "b55c-7af6-d223-dc6f"
     },
     {
@@ -4741,7 +4785,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12\" of this unit to be the targets.",
-      "apres": "If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12\" of it to be the targets."
+      "apres": "If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12\" of it to be the targets.",
+      "profil_nom": "Lead from the Front",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4777,6 +4823,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Compendium of Dark Knowledge",
+      "profil_type": "Ability (Activated)",
       "source_profil": "199-21e8-f95c-535f"
     },
     {
@@ -4813,6 +4861,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Barbed Arrows",
+      "profil_type": "Ability (Activated)",
       "source_profil": "f16d-95a0-bfc6-b0e7"
     },
     {
@@ -4834,7 +4884,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Ravening Hunger",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4849,7 +4901,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Immediately after resolving this unit's 'Full Power!' ability, you must roll a number of dice equal to the number of **heat tokens** this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's **heat tokens**.",
-      "apres": "Immediately after resolving this unit's 'Full Charge!' ability, you must roll a number of dice equal to the number of **heat tokens** this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's **heat tokens**."
+      "apres": "Immediately after resolving this unit's 'Full Charge!' ability, you must roll a number of dice equal to the number of **heat tokens** this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's **heat tokens**.",
+      "profil_nom": "Overheating",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -4864,7 +4918,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If this **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18\" of it. After you have done so, this **Great Mawpot** is empty.",
-      "apres": "If the **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18\" of it. After you have done so, the **Great Mawpot** is empty."
+      "apres": "If the **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18\" of it. After you have done so, the **Great Mawpot** is empty.",
+      "profil_nom": "Battlebroth",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4879,7 +4935,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "For the rest of the phase, the following effects apply:\n\n\n• This unit's combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit rolls of 5+.\n• If the target is destroyed by this unit's combat attacks this phase, add 1 to the Attacks characteristic of melee weapons used by other friendly **^^Hedonites of Slaanesh Daemon^^** units while they are wholly within 12\" of and visible to this unit.",
-      "apres": "For the rest of the phase, the following effects apply:\n\n\n• This unit's combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit roll of 5+.\n• If the target is destroyed by this unit's combat attacks this phase, add 1 to the Attacks characteristic of melee weapons used by other friendly **^^Hedonites of Slaanesh Daemon^^** units while they are wholly within 12\" of and visible to this unit."
+      "apres": "For the rest of the phase, the following effects apply:\n\n\n• This unit's combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit roll of 5+.\n• If the target is destroyed by this unit's combat attacks this phase, add 1 to the Attacks characteristic of melee weapons used by other friendly **^^Hedonites of Slaanesh Daemon^^** units while they are wholly within 12\" of and visible to this unit.",
+      "profil_nom": "An Exquisite Trophy",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4894,7 +4952,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If this unit is not in combat, it can immediately move 2D6\". It can pass through the combat ranges of enemy units but it must end that move within 1/2\" of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**'s **^^Charge^^** ability has no effect.",
-      "apres": "If this unit is not in combat, it can immediately move up to 2D6\". It can pass through the combat ranges of enemy units but it must end that move within ½\" of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**'s **^^Charge^^** ability has no effect."
+      "apres": "If this unit is not in combat, it can immediately move up to 2D6\". It can pass through the combat ranges of enemy units but it must end that move within ½\" of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**'s **^^Charge^^** ability has no effect.",
+      "profil_nom": "Paramount Hunter",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4909,7 +4969,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Enemy units cannot end a charge move within 1/2\" of a friendly **Argent Shard** that is wholly within 12\" of this unit and was set up on the battlefield in the same turn.",
-      "apres": "Any number of friendly **Argent Shards** can use the 'Sorcerous Duplication' ability in the same phase."
+      "apres": "Any number of friendly **Argent Shards** can use the 'Sorcerous Duplication' ability in the same phase.",
+      "profil_nom": "Masters of the Silver Towers",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -4924,7 +4986,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If this unit is **under orders**, roll a dice. On a 3+, pick 1 of the following effects.\n***Nullshot*:** Subtract 1 from ward rolls for damage points inflicted by attacks made with this unit's **Godbreaker Cannon** this phase.\n***Heavy Shot*:** Add 1 to the Rend characteristic of this unit's **Godbreaker Cannon** this phase.\n***Grapeshot*:** After that **^^Shoot^^** ability has been resolve, if all of the attacks made with this unit's **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit's combat range.",
-      "apres": "If this unit is **under orders**, roll a dice. On a 3+, pick 1 of the following effects.\n***Nullshot*:** Subtract 1 from ward rolls for damage points inflicted by attacks made with this unit's **Godbreaker Cannon** this phase.\n***Heavy Shot*:** Add 1 to the Rend characteristic of this unit's **Godbreaker Cannon** this phase.\n***Grapeshot*:** After that **^^Shoot^^** ability has been resolved, if all of the attacks made with this unit's **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit's combat range."
+      "apres": "If this unit is **under orders**, roll a dice. On a 3+, pick 1 of the following effects.\n***Nullshot*:** Subtract 1 from ward rolls for damage points inflicted by attacks made with this unit's **Godbreaker Cannon** this phase.\n***Heavy Shot*:** Add 1 to the Rend characteristic of this unit's **Godbreaker Cannon** this phase.\n***Grapeshot*:** After that **^^Shoot^^** ability has been resolved, if all of the attacks made with this unit's **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit's combat range.",
+      "profil_nom": "Special Ammunition",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4939,7 +5003,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Make an unbinding roll of 2D6. If the roll exceeds the casting value, the spell is unbound and its effect is not resolved.\nIf the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase.",
-      "apres": "Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved.\nIf the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase."
+      "apres": "Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved.\nIf the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase.",
+      "profil_nom": "Spellmaster",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4954,7 +5020,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "If this unit is not in combat, pick a friendly **^^Moonclan^^** unit wholly within 12\" of it to be the target.",
-      "apres": "If this unit is not in combat, pick a friendly **^^Moonclan^^** unit wholly within 12\" of it and visible to it to be the target."
+      "apres": "If this unit is not in combat, pick a friendly **^^Moonclan^^** unit wholly within 12\" of it and visible to it to be the target.",
+      "profil_nom": "Looncap Mushrooms",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4969,7 +5037,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to the Rend characteristic of the targets' **Rot Fly's Mouthparts and Sting** melee weapons for the rest of the turn.",
-      "apres": "Add 1 to the Rend characteristic of the targets' **Rot Fly's Mouthparts and Sting** for the rest of the turn."
+      "apres": "Add 1 to the Rend characteristic of the targets' **Rot Fly's Mouthparts and Sting** for the rest of the turn.",
+      "profil_nom": "Master of Rot Flies",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -4984,7 +5054,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon's Claws** is 4.",
-      "apres": "While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon's Jaws Claws** is 4."
+      "apres": "While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon's Jaws Claws** is 4.",
+      "profil_nom": "Battle Damaged",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -4999,7 +5071,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a friendly **Crypt Flayers** ability that used the 'To Our Liege' ability this turn and is wholly within 9\" of this unit to be the target.",
-      "apres": "Pick a friendly **Crypt Flayers** unit that used the 'To Our Liege' ability this turn and is wholly within 9\" of this unit to be the target."
+      "apres": "Pick a friendly **Crypt Flayers** unit that used the 'To Our Liege' ability this turn and is wholly within 9\" of this unit to be the target.",
+      "profil_nom": "On Winged Steeds",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5014,7 +5088,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "If this **^^Manifestation^^** has 6 **soul points**, pick any number of enemy units within 6\" of this unit to be the targets.",
-      "apres": "If this **^^Manifestation^^** has 6 **soul points**, pick any number of enemy units within 6\" of this **^^Manifestation^^** to be the targets."
+      "apres": "If this **^^Manifestation^^** has 6 **soul points**, pick any number of enemy units within 6\" of this **^^Manifestation^^** to be the targets.",
+      "profil_nom": "Soul Eruption",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5050,6 +5126,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Rousing Accompaniment",
+      "profil_type": "Ability (Activated)",
       "source_profil": "dc61-1f39-51f9-52da"
     },
     {
@@ -5065,7 +5143,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If any attacks made with this unit's **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, the target unit is **entangled** until the start of your next turn. Halve the Move characteristic of a unit while it is **entangled**.",
-      "apres": "If any attacks made with this unit's **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, halve the Move characteristic of the target unit until the start of your next turn."
+      "apres": "If any attacks made with this unit's **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, halve the Move characteristic of the target unit until the start of your next turn.",
+      "profil_nom": "Flinger",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5080,7 +5160,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If this unit has not already **engineered the outcome** this battle round, instead of making a casting roll, unbinding roll, banishment roll, hit roll, wound roll, or save roll for a visible friendly **^^Disciples of Tzeentch^^** unit wholly within 12\" of this unit, this unit can **engineer the outcome**.\nIf the roll would have been a D6 roll, you can use a value of 6 for the roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified.",
-      "apres": "If this unit has not already **engineered the outcome** this battle round, instead of making a casting roll, unbinding roll, banishment roll, hit roll, wound roll, or save roll for a visible friendly **^^Disciples of Tzeentch^^** unit wholly within 12\" of this unit, this unit can **engineer the outcome**.\nIf the roll would have been a D6 roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified."
+      "apres": "If this unit has not already **engineered the outcome** this battle round, instead of making a casting roll, unbinding roll, banishment roll, hit roll, wound roll, or save roll for a visible friendly **^^Disciples of Tzeentch^^** unit wholly within 12\" of this unit, this unit can **engineer the outcome**.\nIf the roll would have been a D6 roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified.",
+      "profil_nom": "Master of Destiny",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5101,7 +5183,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Inspired Ferocity",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5122,7 +5206,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Siphon Power",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5143,7 +5229,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Wild Form",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5158,7 +5246,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Pick a friendly **^^Brute^^** unit that has not used a **^^Fight^^** ability  this turn and is within this unit's combat range to be the target. The  target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved. If it is picked to do so, add 1 to the Attacks characteristic of that unit's melee weapons for the rest of the turn.",
-      "apres": "Pick a friendly **^^Brute^^** unit that has not used a **^^Fight^^** ability  this turn and is within this unit's combat range to be the target. The  target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved. If it is picked to do so, add 1 to the Attacks characteristic of the target's melee weapons for the rest of the turn."
+      "apres": "Pick a friendly **^^Brute^^** unit that has not used a **^^Fight^^** ability  this turn and is within this unit's combat range to be the target. The  target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved. If it is picked to do so, add 1 to the Attacks characteristic of the target's melee weapons for the rest of the turn.",
+      "profil_nom": "Lead da Brutes",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5173,7 +5263,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "For the rest of the turn, add 1 to the Attacks characteristic of this unit's **Drakespawn's Ferocious Jaws** while it is in combat with any enemy units that had any damage points allocated to them this phase or that had any models slain this phase.",
-      "apres": "For the rest of the phase, add 1 to the Attacks characteristic of this unit's **Drakespawn's Ferocious Jaws** while it is in combat with any enemy units that had any damage points allocated to them this phase or that had any models slain this phase."
+      "apres": "For the rest of the phase, add 1 to the Attacks characteristic of this unit's **Drakespawn's Ferocious Jaws** while it is in combat with any enemy units that had any damage points allocated to them this phase or that had any models slain this phase.",
+      "profil_nom": "Bestial Instincts",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5209,6 +5301,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Tanglethorn Thickets",
+      "profil_type": "Ability (Activated)",
       "source_profil": "f8bc-87ef-48a3-3228"
     },
     {
@@ -5224,7 +5318,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a friendly non-**^^Hero Ruination Chamber^^** unit wholly within 12\" of this unit.",
-      "apres": "Pick a friendly non-**^^Hero Ruination Chamber^^** unit wholly within 12\" of this unit.to be the target."
+      "apres": "Pick a friendly non-**^^Hero Ruination Chamber^^** unit wholly within 12\" of this unit.to be the target.",
+      "profil_nom": "Deliver Judgement",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5239,7 +5335,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "That unit can use 2 **^^Fight^^** abilities this phase. After the first is used, however, that unit has **^^Strike-last^^** for the rest of the turn.",
-      "apres": "The target can use 2 **^^Fight^^** abilities this phase. After the first is used, however, the target has **^^Strike-last^^** for the rest of the turn."
+      "apres": "The target can use 2 **^^Fight^^** abilities this phase. After the first is used, however, the target has **^^Strike-last^^** for the rest of the turn.",
+      "profil_nom": "Deliver Judgement",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5254,7 +5352,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12\" of this unit to be the target.",
-      "apres": "Pick a visible friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12\" of this unit to be the target."
+      "apres": "Pick a visible friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12\" of this unit to be the target.",
+      "profil_nom": "Discharge Armour",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5313,7 +5413,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Turn (Army), YourHero Phase",
-      "apres": "Your Hero Phase"
+      "apres": "Your Hero Phase",
+      "profil_nom": "Mercenary Attitudes",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5328,7 +5430,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
-      "apres": "Pick a visible friendly unit within 12\" of this unit to be the target, then make a casting roll of 2D6."
+      "apres": "Pick a visible friendly unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+      "profil_nom": "Miasma of Pestilence",
+      "profil_type": "Ability (Spell)"
     },
     {
       "type": "abilities",
@@ -5343,7 +5447,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Until the start of your next turn, other than the **Companion** ability, weapon abilities for attacks that target that friendly unit have no effect.",
-      "apres": "Until the start of your next turn, other than the **Companion** weapon ability, weapon abilities for attacks that target that friendly unit have no effect."
+      "apres": "Until the start of your next turn, other than the **Companion** weapon ability, weapon abilities for attacks that target that friendly unit have no effect.",
+      "profil_nom": "Miasma of Pestilence",
+      "profil_type": "Ability (Spell)"
     },
     {
       "type": "abilities",
@@ -5358,7 +5464,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Turn (Army)",
-      "apres": "Once Per Turn (Army), End of Any Turn"
+      "apres": "Once Per Turn (Army), End of Any Turn",
+      "profil_nom": "Light a Pyre",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5379,7 +5487,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Circling Spheres",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5400,7 +5510,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Tendrils of Light and Shadow",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5415,7 +5527,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick up to 3 visible friendly **^^Hurakan^^** units wholly within 12\" of this unit to be the targets.",
-      "apres": "Pick up to 3 friendly **^^Hurakan^^** unit wholly within 12\" of this unit to be the targets."
+      "apres": "Pick up to 3 friendly **^^Hurakan^^** unit wholly within 12\" of this unit to be the targets.",
+      "profil_nom": "Windleap",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5430,7 +5544,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If that enemy unit does not end the move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on it after the **^^Move^^** ability has been resolved.",
-      "apres": "If that enemy unit does not end that move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on that enemy unit after the **^^Move^^** ability has been resolved."
+      "apres": "If that enemy unit does not end that move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on that enemy unit after the **^^Move^^** ability has been resolved.",
+      "profil_nom": "Irresistible Lure",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5445,7 +5561,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
-      "apres": "Remove this unit from the battlefield and set up it again on the battlefield more than 9\" from all enemy units."
+      "apres": "Remove this unit from the battlefield and set up it again on the battlefield more than 9\" from all enemy units.",
+      "profil_nom": "On Rotten Wings",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5481,6 +5599,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Necrotic Blast",
+      "profil_type": "Ability (Activated)",
       "source_profil": "846c-e117-b178-2ddf"
     },
     {
@@ -5496,7 +5616,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a visible friendly **^^Cities of Sigmar Aelf^^** unit wholly within 6\" of this unit to be the target.",
-      "apres": "Pick a friendly **^^Cities of Sigmar Aelf^^** unit wholly within 6\" of this unit to be the target."
+      "apres": "Pick a friendly **^^Cities of Sigmar Aelf^^** unit wholly within 6\" of this unit to be the target.",
+      "profil_nom": "Cruel Sacrifice",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5517,7 +5639,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Deathly Passage",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5538,7 +5662,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Multiple Parts",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5553,7 +5679,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Pick a friendly non-**^^Hero Moonclan Cavalry^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved.",
-      "apres": "Pick a friendly non-**^^Hero Moonclan Cavalry^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target's combat attacks for the rest of the turn."
+      "apres": "Pick a friendly non-**^^Hero Moonclan Cavalry^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target's combat attacks for the rest of the turn.",
+      "profil_nom": "Let's Get Bouncin'!",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5574,7 +5702,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Mechanisms of Time",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5610,6 +5740,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Awakening Slumbering Spirits",
+      "profil_type": "Ability (Activated)",
       "source_profil": "3cca-f963-57d-c0a8"
     },
     {
@@ -5646,6 +5778,8 @@
         "keywords": "**^^Rampage^^**",
         "cout_cp": ""
       },
+      "profil_nom": "Eldest of Elders",
+      "profil_type": "Ability (Activated)",
       "source_profil": "e098-e999-62c9-9fdb"
     },
     {
@@ -5661,7 +5795,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Turn (Army), Reaction: You declared a Fight ability for this unit in the enemy combat phase",
-      "apres": "Once Per Turn (Army), Reaction: You declared a **^^Fight^^** ability for this unit"
+      "apres": "Once Per Turn (Army), Reaction: You declared a **^^Fight^^** ability for this unit",
+      "profil_nom": "Quit Hogging Da Fun!",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5676,7 +5812,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a friendly non-**^^Hero^^** non-**^^Unique Disciples of Tzeentch Daemon^^** unit that has been destroyed to be the target.",
-      "apres": "Pick a friendly non-**^^Hero Disciples of Tzeentch Daemon^^** unit that has been destroyed to be the target."
+      "apres": "Pick a friendly non-**^^Hero Disciples of Tzeentch Daemon^^** unit that has been destroyed to be the target.",
+      "profil_nom": "Summon Daemons of Tzeentch",
+      "profil_type": "Ability (Command)"
     },
     {
       "type": "abilities",
@@ -5712,6 +5850,8 @@
         "keywords": "**^^Rampage^^**",
         "cout_cp": ""
       },
+      "profil_nom": "Hand of the Everqueen",
+      "profil_type": "Ability (Activated)",
       "source_profil": "95a7-7f72-7aee-d38c"
     },
     {
@@ -5748,6 +5888,8 @@
         "keywords": "**^^Spell^^**",
         "cout_cp": ""
       },
+      "profil_nom": "Protection of the Everqueen",
+      "profil_type": "Ability (Spell)",
       "source_profil": "b3f2-fbf6-5483-7d40"
     },
     {
@@ -5824,6 +5966,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Forceful Command",
+      "profil_type": "Ability (Spell)",
       "source_profil": "8e9a-26f0-33a5-50e9"
     },
     {
@@ -5839,7 +5983,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Each target can use **^^Shoot^^** and/or **^^Charge^^** abilitie even if it used a **^^Retreat^^** ability this turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn.",
-      "apres": "Each target can use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Retreat^^** ability in the same turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn."
+      "apres": "Each target can use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Retreat^^** ability in the same turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn.",
+      "profil_nom": "Aggressive Defenders",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5854,7 +6000,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to hit rolls for the targets' **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn.",
-      "apres": "Add 1 to hit rolls for attacks made with the targets' **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn."
+      "apres": "Add 1 to hit rolls for attacks made with the targets' **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn.",
+      "profil_nom": "Bite da Moon!",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5890,6 +6038,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "You! Amuse Us!",
+      "profil_type": "Ability (Activated)",
       "source_profil": "f1eb-18bc-1827-e173"
     },
     {
@@ -5905,7 +6055,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "After that **^^Shoot^^** ability has been resolved, if all of this unit's attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if this unit is wholly within 12\" of a friendly **Mortisan Ossifector**, and add 1 to the roll if any other friendly **Mortek Crawler** units picked that enemy unit to be the target of all of their shooting attacks this turn. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn",
-      "apres": "After that **^^Shoot^^** ability has been resolved, if all of this unit's attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if this unit is wholly within 12\" of a friendly **Mortisan Ossifector**, and add 1 to the roll if any other friendly **Mortek Crawlers** picked that enemy unit to be the target of all of their shooting attacks this turn. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn"
+      "apres": "After that **^^Shoot^^** ability has been resolved, if all of this unit's attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if this unit is wholly within 12\" of a friendly **Mortisan Ossifector**, and add 1 to the roll if any other friendly **Mortek Crawlers** picked that enemy unit to be the target of all of their shooting attacks this turn. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn",
+      "profil_nom": "Deathly Barrage",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5920,7 +6072,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "This unit can move a distance up to the value of the charge roll. During that move, this unit can move into combat and can pass through models in the target unit, but it must end that move within 1/2\" of the target. Then, inflict D3 mortal damage on the target. If it does so, this unit has charged.",
-      "apres": "This unit can move a distance up to the value of the charge roll. It can move through the combat ranges of enemy units and must end that move within 1/2\" of the target. Then, inflict D3 mortal damage on the target. If it does so, this unit has charged."
+      "apres": "This unit can move a distance up to the value of the charge roll. It can move through the combat ranges of enemy units and must end that move within 1/2\" of the target. Then, inflict D3 mortal damage on the target. If it does so, this unit has charged.",
+      "profil_nom": "Attention Seekers",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5935,7 +6089,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If this unit charged this turn, roll a D3. On a 2+, this unit can move 2D6\". It can move through  the combat range of enemy units and can end that move in combat. Then, pick an enemy unit that this unit passed across during that move. Inflict an amount of mortal damage on the target equal to the D3 roll. If the target is **^^Infantry^^**, double the mortal damage inflicted.",
-      "apres": "If this unit charged this turn, roll a D3. On a 2+, this unit can move 2D6\". It can pass through  the combat ranges of enemy units and can end that move in combat. Then, pick an enemy unit that this unit passed across during that move. Inflict an amount of mortal damage on the target equal to the D3 roll. If that enemy unit is **^^Infantry^^**, double the mortal damage inflicted."
+      "apres": "If this unit charged this turn, roll a D3. On a 2+, this unit can move 2D6\". It can pass through  the combat ranges of enemy units and can end that move in combat. Then, pick an enemy unit that this unit passed across during that move. Inflict an amount of mortal damage on the target equal to the D3 roll. If that enemy unit is **^^Infantry^^**, double the mortal damage inflicted.",
+      "profil_nom": "Destructive Bulk",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5956,7 +6112,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "End Given Form",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -5977,7 +6135,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Pull of the Nadir",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -5992,7 +6152,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick up to 3 visible enemy units within 6\" of this unit this unit to be the targets.",
-      "apres": "Pick up to 3 visible enemy units within 6\" of this unit to be the targets."
+      "apres": "Pick up to 3 visible enemy units within 6\" of this unit to be the targets.",
+      "profil_nom": "Searing Desert Winds",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6028,6 +6190,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Akhelian Insights",
+      "profil_type": "Ability (Passive)",
       "source_profil": "25-a26-e82a-5d1a"
     },
     {
@@ -6043,7 +6207,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick this unit and up to 2 friendly **Frost Sabres** units in this unit's regiment if none of those units have been deployed.",
-      "apres": "Pick this unit and up to 2 friendly **Frost Sabres** units if those units have not been deployed."
+      "apres": "Pick this unit and up to 2 friendly **Frost Sabres** units if those units have not been deployed.",
+      "profil_nom": "Masters of Ambush",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6058,7 +6224,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Battle (Army), Deployment Phase",
-      "apres": "Once Per Turn (Army), Deployment Phase"
+      "apres": "Once Per Turn (Army), Deployment Phase",
+      "profil_nom": "Get Orf Me Land!",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6073,7 +6241,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "This unit's **Sabrefang**, **Gnoblars** and **Trap** are **Mantrapper accomplice** tokens. After setting up this unit on the battlefield for the first time, place all its tokens next to it.\n\nIf an enemy unit is destroyed or removed from the battlefield while any of this unit's **Mantrapper accomplices** are next to it (see the 'Just a Little Closer...' ability), remove that **Mantrapper accomplice** from the battlefield.",
-      "apres": "This unit's **Sabrefang**, **Gnoblars** and **Trap** are **Mantrapper accomplice** tokens. After setting up this unit on the battlefield for the first time, place all its tokens next to it.\n\nIf an enemy unit is destroyed or removed from the battlefield while any of this unit's **Mantrapper accomplices** are next to it remove those **Mantrapper accomplices** from the battlefield."
+      "apres": "This unit's **Sabrefang**, **Gnoblars** and **Trap** are **Mantrapper accomplice** tokens. After setting up this unit on the battlefield for the first time, place all its tokens next to it.\n\nIf an enemy unit is destroyed or removed from the battlefield while any of this unit's **Mantrapper accomplices** are next to it remove those **Mantrapper accomplices** from the battlefield.",
+      "profil_nom": "Mantrapper's Accomplices",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6088,7 +6258,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick up to 2 visible **Flamers of Tzeentch** units wholly within 12\" of this unit to be the targets.",
-      "apres": "Pick up to 2 visible friendly **Flamers of Tzeentch** units wholly within 12\" of this unit to be the targets."
+      "apres": "Pick up to 2 visible friendly **Flamers of Tzeentch** units wholly within 12\" of this unit to be the targets.",
+      "profil_nom": "Heart of the Inferno",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6103,7 +6275,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12\" of this unit to be the target.",
-      "apres": "Pick a visible friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12\" of this unit to be the target."
+      "apres": "Pick a visible friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12\" of this unit to be the target.",
+      "profil_nom": "Refined Creations",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6118,7 +6292,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Turn (Army), Your Hero Phase",
-      "apres": "Once Per Turn (Army), Your Combat Phase"
+      "apres": "Once Per Turn (Army), Your Combat Phase",
+      "profil_nom": "Paragon of Slaughter",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6139,7 +6315,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Chained to the Realms",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6160,7 +6338,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Multiple Parts",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6175,7 +6355,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Pick a friendly **^^Cities of Sigmar Duardin^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit's combat range to be the target. The target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved.",
-      "apres": "Pick a friendly non-**^^Hero Cities of Sigmar Duardin^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit's combat range to be the target. The target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved."
+      "apres": "Pick a friendly non-**^^Hero Cities of Sigmar Duardin^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit's combat range to be the target. The target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved.",
+      "profil_nom": "Fearless Leader",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6190,7 +6372,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "While this unit has 10 or more damage points, the Attacks characteristic of **Vulcha's Talons and Beak** is 5.",
-      "apres": "While this unit has 10 or more damage points, the Attacks characteristic of its **Vulcha's Talons and Beak** is 5."
+      "apres": "While this unit has 10 or more damage points, the Attacks characteristic of its **Vulcha's Talons and Beak** is 5.",
+      "profil_nom": "Battle Damaged",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6205,7 +6389,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Turn (Army), Your Hero Phase",
-      "apres": "Once Per Turn (Army), Any Hero Phase"
+      "apres": "Once Per Turn (Army), Any Hero Phase",
+      "profil_nom": "Freeguild Adjutants",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6220,7 +6406,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a D3 for each enemy unit within 6\" of this **^^Manifestation^^**. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has **^^Strike-last^^** for the rest of the turn.",
-      "apres": "Roll a D3 for each enemy unit within 6\" of this **^^Manifestation^^**. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has **^^Strike-last^^** for the rest of the turn."
+      "apres": "Roll a D3 for each enemy unit within 6\" of this **^^Manifestation^^**. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has **^^Strike-last^^** for the rest of the turn.",
+      "profil_nom": "Turn to Stone",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6256,6 +6444,8 @@
         "keywords": "**^^Move^^**",
         "cout_cp": ""
       },
+      "profil_nom": "Thaumaturge Hunger",
+      "profil_type": "Ability (Activated)",
       "source_profil": "265b-b879-3cf-7839"
     },
     {
@@ -6271,7 +6461,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick an enemy unit in combat with this unit's **Curseblood** to be the target.",
-      "apres": "Pick an enemy unit in combat with this unit to be the target."
+      "apres": "Pick an enemy unit in combat with this unit to be the target.",
+      "profil_nom": "Gut-wrenching Howl",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6286,7 +6478,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a dice. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn.",
-      "apres": "Roll a dice. Add 1 to the roll for each **Curseblood** in this unit. On a 4+, the target has **^^Strike-last^^** for the rest of the turn."
+      "apres": "Roll a dice. Add 1 to the roll for each **Curseblood** in this unit. On a 4+, the target has **^^Strike-last^^** for the rest of the turn.",
+      "profil_nom": "Gut-wrenching Howl",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6301,7 +6495,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Any Combat Phase",
-      "apres": "Once Per Turn (Army), Any Combat Phase"
+      "apres": "Once Per Turn (Army), Any Combat Phase",
+      "profil_nom": "Gut-wrenching Howl",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6316,7 +6512,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick whether Ellania leads or Ellathor leads.",
-      "apres": "Pick whether Ellania will take the lead or Ellathor will take the lead."
+      "apres": "Pick whether Ellania will take the lead or Ellathor will take the lead.",
+      "profil_nom": "Equal Prodigies",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6331,7 +6529,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "If Ellania leads, until the start of your next turn, add 1 to this unit's power level and it has **^^Ward (4+)^^**. \nIf Ellathor leads, until the start of your next turn, add the current battle round number to the Damage characteristic of **Altairi**.",
-      "apres": "If Ellania takes the lead, until the start of your next turn, add 1 to this unit's power level and it has **^^Ward (4+)^^**. \nIf Ellathor takes the lead, until the start of your next turn, add the current battle round number to the Damage characteristic of **Altairi**."
+      "apres": "If Ellania takes the lead, until the start of your next turn, add 1 to this unit's power level and it has **^^Ward (4+)^^**. \nIf Ellathor takes the lead, until the start of your next turn, add the current battle round number to the Damage characteristic of **Altairi**.",
+      "profil_nom": "Equal Prodigies",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6346,7 +6546,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Once Per Battle, Your Movement Phase",
-      "apres": "Once Per Battle (Army), Your Movement Phase"
+      "apres": "Once Per Battle (Army), Your Movement Phase",
+      "profil_nom": "Guild Bombs",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6367,7 +6569,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Arcane Passage",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6388,7 +6592,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Two-Way Mirror",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6403,7 +6609,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "While this unit has 10 or more damage points, the Attacks characteristic of its **Karak War Council's Armoury** is 4.",
-      "apres": "While this unit has 10 or more damage points, the Attacks characteristic of **Karak War Council's Armoury** is 4."
+      "apres": "While this unit has 10 or more damage points, the Attacks characteristic of **Karak War Council's Armoury** is 4.",
+      "profil_nom": "Battle Damaged",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6418,7 +6626,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Your Hero Phase",
-      "apres": "Once Per Turn (Army), Your Hero Phase"
+      "apres": "Once Per Turn (Army), Your Hero Phase",
+      "profil_nom": "Roaring Idol",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6433,7 +6643,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Any Charge Phase",
-      "apres": "Once Per Turn (Army), Any Combat Phase"
+      "apres": "Once Per Turn (Army), Any Combat Phase",
+      "profil_nom": "Wrathful Repulsion",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6448,7 +6660,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a friendly **Alarith Stoneguard** unit wholly within 12\" of this unit to be the target.",
-      "apres": "Pick a visible friendly **Alarith Stoneguard** unit wholly within 12\" of this unit to be the target."
+      "apres": "Pick a visible friendly **Alarith Stoneguard** unit wholly within 12\" of this unit to be the target.",
+      "profil_nom": "Strength of Stone",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6484,6 +6698,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Dance of the Wailing Blade",
+      "profil_type": "Ability (Activated)",
       "source_profil": "bec4-a331-fb54-4d4a"
     },
     {
@@ -6505,7 +6721,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Harbinger of Horror",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6520,7 +6738,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Each time you make a delusion roll, you can add 1 or subtract 1 from the roll.",
-      "apres": "Each time you make a delusion roll, you can add 1 to or subtract 1 from the roll."
+      "apres": "Each time you make a delusion roll, you can add 1 to or subtract 1 from the roll.",
+      "profil_nom": "Epicentre of Delusion",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6535,7 +6755,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a visible enemy model within 18\" of this unit to be the target, pick another enemy unit that is visible to the target and within the target's combat range to be the victim, then make a casting roll of 2D6. You can only pick the target's unit to be the victim if that unit has 2 or more models.",
-      "apres": "Pick a visible enemy model within 18\" of this unit to be the target, pick an enemy unit that is visible to the target and within the target's combat range to be the victim, then make a casting roll of 2D6. You can only pick the target's unit to be the victim if that unit has 2 or more models."
+      "apres": "Pick a visible enemy model within 18\" of this unit to be the target, pick an enemy unit that is visible to the target and within the target's combat range to be the victim, then make a casting roll of 2D6. You can only pick the target's unit to be the victim if that unit has 2 or more models.",
+      "profil_nom": "Glimpse of Delusion",
+      "profil_type": "Ability (Spell)"
     },
     {
       "type": "abilities",
@@ -6550,7 +6772,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Pick 1 of the target's melee weapons. Immediately resolve combat attacks made with that weapon against the victim.",
-      "apres": "Pick 1 of the target's melee weapons. Immediately resolve combat attacks for the target made with that weapon against the victim."
+      "apres": "Pick 1 of the target's melee weapons. Immediately resolve combat attacks for the target made with that weapon against the victim.",
+      "profil_nom": "Glimpse of Delusion",
+      "profil_type": "Ability (Spell)"
     },
     {
       "type": "abilities",
@@ -6565,7 +6789,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick an enemy unit that charged this turn and is in combat with this unit or with a friendly **Plague Drones** wholly within 12\" of this unit to be the target.",
-      "apres": "Pick an enemy unit that charged this turn and is in combat with this unit or with a friendly **Plague Drones** unit wholly within 12\" of this unit to be the target."
+      "apres": "Pick an enemy unit that charged this turn and is in combat with this unit or with a friendly **Plague Drones** unit wholly within 12\" of this unit to be the target.",
+      "profil_nom": "Thrice-ripened Death's Heads",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6580,7 +6806,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Any Combat Phase",
-      "apres": "Once Per Turn (Army), Any Combat Phase"
+      "apres": "Once Per Turn (Army), Any Combat Phase",
+      "profil_nom": "Thrice-ripened Death's Heads",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6616,6 +6844,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Draughts of Delusion",
+      "profil_type": "Ability (Activated)",
       "source_profil": "7f32-94af-b73d-8879"
     },
     {
@@ -6631,7 +6861,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Set up this unit anywhere on the battlefield more than 6\" from the enemy **mark** and more than 9\" from all other enemy units. Then, set up the **Callis and Toll** unit **in the shadows** wholly within 6\" of this unit, more than 6\" from the enemy **mark** and more than 9\" from all other enemy units.",
-      "apres": "Set up this unit on the battlefield more than 6\" from the enemy **mark** and more than 9\" from all other enemy units. Then, set up the friendly **Callis and Toll** unit **in the shadows** wholly within 6\" of this unit, more than 6\" from the enemy **mark** and more than 9\" from all other enemy units."
+      "apres": "Set up this unit on the battlefield more than 6\" from the enemy **mark** and more than 9\" from all other enemy units. Then, set up the friendly **Callis and Toll** unit **in the shadows** wholly within 6\" of this unit, more than 6\" from the enemy **mark** and more than 9\" from all other enemy units.",
+      "profil_nom": "Emerge from the Shadows",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6646,7 +6878,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "While a friendly **Callis and Toll** unit is wholly within this unit's combat range, both this unit and that friendly unit have **^^Ward (5+)^^**.",
-      "apres": "While a friendly **Callis and Toll** unit is within this unit's combat range, both this unit and that friendly unit have **^^Ward (5+)^^**."
+      "apres": "While a friendly **Callis and Toll** unit is within this unit's combat range, both this unit and that friendly unit have **^^Ward (5+)^^**.",
+      "profil_nom": "Saviours of Cinderfall",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6661,7 +6895,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "If this unit charged this turn, roll a dice. On a 3+, pick an enemy unit within 1\" of it to be the target.",
-      "apres": "If this unit charged this phase, roll a dice. On a 3+, pick a visible enemy unit within 1\" of it to be the target."
+      "apres": "If this unit charged this phase, roll a dice. On a 3+, pick a visible enemy unit within 1\" of it to be the target.",
+      "profil_nom": "Mountain of Loathsome Flesh",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6682,7 +6918,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Dazzling Illumination",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6697,7 +6935,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Depict a rune of your choice on your **battle scripture**.\n**Designer's Note:** *This allows you to have that rune depicted earlier in the **battle scripture** for the purposes of other abilities. Do not resolve the effect of the 'Depict Rune' ability as part of this ability.\nThere is a smaller diamond in the battle scripture diamond in the Rules Reference where you can record this extra rune.*",
-      "apres": "Depict a rune of your choice on your **battle scripture**.\n**Designer's Note:** *This allows you to have that rune depicted earlier in the **battle scripture** for the purposes of other abilities. Do not resolve the effect of the 'Depict Rune' ability as part of this ability."
+      "apres": "Depict a rune of your choice on your **battle scripture**.\n**Designer's Note:** *This allows you to have that rune depicted earlier in the **battle scripture** for the purposes of other abilities. Do not resolve the effect of the 'Depict Rune' ability as part of this ability.",
+      "profil_nom": "Discs of the Aelementiri",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6718,7 +6958,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Morbid Detonation",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6739,7 +6981,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Necrotic Vortex",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6754,7 +6998,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to charge rolls for each **daemonic power point** it has.",
-      "apres": "Add 1 to charge rolls for this unit for each **daemonic power point** it has."
+      "apres": "Add 1 to charge rolls for this unit for each **daemonic power point** it has.",
+      "profil_nom": "Crush the Unworthy",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6775,7 +7021,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Ensnaring Soul-drain",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6796,7 +7044,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Multiple Parts",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6832,6 +7082,8 @@
         "keywords": "**^^Rampage^^**",
         "cout_cp": ""
       },
+      "profil_nom": "Coils of the Shadow Queen",
+      "profil_type": "Ability (Activated)",
       "source_profil": "45b1-996a-ba6-aef1"
     },
     {
@@ -6847,7 +7099,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a **^^Spell^^** or **^^Prayer^^** ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, **^^Spell^^** ability or **^^Prayer^^** ability.",
-      "apres": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a **^^Spell^^** or **^^Prayer^^** ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, **^^Spell^^** ability or **^^Prayer^^** ability. This unit can use this ability even if it has been destroyed."
+      "apres": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a **^^Spell^^** or **^^Prayer^^** ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, **^^Spell^^** ability or **^^Prayer^^** ability. This unit can use this ability even if it has been destroyed.",
+      "profil_nom": "Infected",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6862,7 +7116,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a dice. On a 3+:\n• If the target is a **^^Serfs^^** unit, return up to 3 slain models to it.\n• If the target is a **^^Knights^^** unit, return 1 slain model to it.",
-      "apres": "• If the target is a **^^Serfs^^** unit, you can return up to 3 slain models to that unit.\n• If the target is a **^^Knights^^** unit, you can return 1 slain model to that unit."
+      "apres": "• If the target is a **^^Serfs^^** unit, you can return up to 3 slain models to that unit.\n• If the target is a **^^Knights^^** unit, you can return 1 slain model to that unit.",
+      "profil_nom": "Countless Servants",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6877,7 +7133,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a dice. On a 3+, for the rest of the turn, the target can use **^^Charge^^** abilities even if it used a **^^Run^^** ability in the same turn.",
-      "apres": "Roll a dice. On a 3+, until the start of your next turn, the target can use **^^Charge^^** abilities even if it used a **^^Run^^** ability in the same turn."
+      "apres": "Roll a dice. On a 3+, until the start of your next turn, the target can use **^^Charge^^** abilities even if it used a **^^Run^^** ability in the same turn.",
+      "profil_nom": "Avian Swiftness",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6892,7 +7150,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6\" of the target.",
-      "apres": "Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6\" of this unit to be the target."
+      "apres": "Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6\" of this unit to be the target.",
+      "profil_nom": "Wit of Beasts",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6907,7 +7167,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "The target's melee weapons have the **Companion** ability for the rest of the turn.",
-      "apres": "The target's melee weapons have the **Companion** weapon ability for the rest of the turn."
+      "apres": "The target's melee weapons have the **Companion** weapon ability for the rest of the turn.",
+      "profil_nom": "Wit of Beasts",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6928,7 +7190,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Broken Link",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -6949,7 +7213,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Traverse the Tides of Death",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -6985,6 +7251,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Budding Forests",
+      "profil_type": "Ability (Passive)",
       "source_profil": "3885-ae8f-a0ed-7b62"
     },
     {
@@ -7021,6 +7289,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Warriors of the Woods",
+      "profil_type": "Ability (Passive)",
       "source_profil": "cfe2-4d56-64ae-1b9a"
     },
     {
@@ -7042,7 +7312,9 @@
         "casting_value": "",
         "keywords": "**^^Core^^**, **^^Move^^**",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Scything Blade",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -7063,7 +7335,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "The Pendulum Swings",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -7078,7 +7352,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Ignore negative modifiers to hit rolls and wound rolls for this unit's attacks.",
-      "apres": "Ignore negative modifiers to hit rolls and wound rolls for this unit's combat attacks."
+      "apres": "Ignore negative modifiers to hit rolls and wound rolls for this unit's combat attacks.",
+      "profil_nom": "Supreme Swordmaster",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -7114,6 +7390,8 @@
         "keywords": "",
         "cout_cp": ""
       },
+      "profil_nom": "Deadly Aura",
+      "profil_type": "Ability (Passive)",
       "source_profil": "12b7-ab68-ac10-6ca3"
     },
     {
@@ -7135,7 +7413,9 @@
         "casting_value": "",
         "keywords": "",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Dancing Blades",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -7150,7 +7430,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Remove this unit from the battlefield and set it up again more than 9\" from all enemy units and wholly within 3\" of:\n• An objective or terrain feature that has a friendly **Pestilent Pollutant**, or\n• A **^^Polluted^^** terrain feature (see Gelgus Pust's 'Master Contaminator' ability), or\n• An objective you control",
-      "apres": "Remove this unit from the battlefield and set it up again more than 9\" from all enemy units and wholly within 3\" of:\n• An objective or terrain feature that has a friendly **Pestilent Pollutant**, or\n• A **^^Polluted^^** terrain feature (see Gelgus Pust's warscroll), or\n• An objective you control"
+      "apres": "Remove this unit from the battlefield and set it up again more than 9\" from all enemy units and wholly within 3\" of:\n• An objective or terrain feature that has a friendly **Pestilent Pollutant**, or\n• A **^^Polluted^^** terrain feature (see Gelgus Pust's warscroll), or\n• An objective you control",
+      "profil_nom": "From the Tainted Earth",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -7165,7 +7447,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to the Rend characteristic of this unit's **Flyrider's Arsenal** for attacks that target enemy units contesting an objective.",
-      "apres": "Add 1 to the Rend characteristic of this unit's **Flyrider's Arsenal** for attacks that target units contesting an objective."
+      "apres": "Add 1 to the Rend characteristic of this unit's **Flyrider's Arsenal** for attacks that target units contesting an objective.",
+      "profil_nom": "Relentless Attackers",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -7180,7 +7464,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a dice for each model in this unit. Add the number of **daemonic power points** this unit has. For each 6+, inflict 1 mortal damage on the target.",
-      "apres": "Roll a dice for each model in this unit. Add the number of **daemonic power points** this unit has. to each roll. For each 6+, inflict 1 mortal damage on the target."
+      "apres": "Roll a dice for each model in this unit. Add the number of **daemonic power points** this unit has. to each roll. For each 6+, inflict 1 mortal damage on the target.",
+      "profil_nom": "Bull Charge",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -7195,7 +7481,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to charge rolls for each **daemonic power point** it has.",
-      "apres": "Add 1 to charge rolls for this unit for each **daemonic power point** it has."
+      "apres": "Add 1 to charge rolls for this unit for each **daemonic power point** it has.",
+      "profil_nom": "Crush the Unworthy",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -7210,7 +7498,9 @@
       "universel": false,
       "champ": "timing",
       "avant": "Your Hero Phase",
-      "apres": "Once Per Turn (Army), Your Hero Phase"
+      "apres": "Once Per Turn (Army), Your Hero Phase",
+      "profil_nom": "Forgefire",
+      "profil_type": "Ability (Prayer)"
     },
     {
       "type": "abilities",
@@ -7225,7 +7515,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Enemy units cannot end a charge move within 1/2\" of a friendly **Argent Shard** that is wholly within 12\" of this unit and was set up on the battlefield in the same turn.",
-      "apres": "Any number of friendly **Argent Shards** can use the 'Sorcerous Duplication' ability in the same phase."
+      "apres": "Any number of friendly **Argent Shards** can use the 'Sorcerous Duplication' ability in the same phase.",
+      "profil_nom": "Masters of the Silver Towers",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "abilities",
@@ -7246,7 +7538,9 @@
         "casting_value": "",
         "keywords": "**^^Core^^**, **^^Move^^**",
         "cout_cp": ""
-      }
+      },
+      "profil_nom": "Pulled to the Grave",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -7261,7 +7555,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll, then you can remove this unit from the battlefield and set it up again on the battlefield within 1\" of the target.",
-      "apres": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll, then you can remove this unit from the battlefield and set it up again within 1\" of the target."
+      "apres": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll, then you can remove this unit from the battlefield and set it up again within 1\" of the target.",
+      "profil_nom": "Rhythm of the Chase",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -7276,7 +7572,9 @@
       "universel": false,
       "champ": "declare",
       "avant": "If this unit charged this turn, pick this unit and up to 2 non-**^^Hero Sigmarite Cavalry^^** units that charged this turn and are wholly within 12\" of this unit to be the targets.",
-      "apres": "If this unit charged this turn, pick this unit and up to 2 visible friendly non-**^^Hero Sigmarite Cavalry^^** units that charged this turn and are wholly within 12\" of this unit to be the targets."
+      "apres": "If this unit charged this turn, pick this unit and up to 2 visible friendly non-**^^Hero Sigmarite Cavalry^^** units that charged this turn and are wholly within 12\" of this unit to be the targets.",
+      "profil_nom": "Run Down the Foe",
+      "profil_type": "Ability (Activated)"
     },
     {
       "type": "abilities",
@@ -7291,7 +7589,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability.",
-      "apres": "Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. as a reaction. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability."
+      "apres": "Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. as a reaction. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability.",
+      "profil_nom": "Mortal Contract",
+      "profil_type": "Ability (Spell)"
     },
     {
       "type": "abilities",
@@ -7306,7 +7606,9 @@
       "universel": false,
       "champ": "effet",
       "avant": "Add 1 to the Rend characteristic of this unit's **Flyrider's Arsenal** for attacks that target enemy units contesting an objective.",
-      "apres": "Add 1 to the Rend characteristic of this unit's **Flyrider's Arsenal** for attacks that target units contesting an objective."
+      "apres": "Add 1 to the Rend characteristic of this unit's **Flyrider's Arsenal** for attacks that target units contesting an objective.",
+      "profil_nom": "Relentless Attackers",
+      "profil_type": "Ability (Passive)"
     },
     {
       "type": "rules",
