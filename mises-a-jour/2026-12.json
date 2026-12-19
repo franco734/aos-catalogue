@@ -9404,6 +9404,70 @@
       }
     },
     {
+      "type": "composition",
+      "id": "23a0-24e5-cc6d-8b41",
+      "nom": "Mortis Reapers",
+      "factions": [
+        "Ossiarch Bonereapers"
+      ],
+      "faction_ids": [
+        "3521-1b3c-7fd9-838b"
+      ],
+      "universel": false,
+      "champ": "armes",
+      "avant": "Reaper' Blades",
+      "apres": "Reaper's Blades",
+      "modele": "Mortis Reaper"
+    },
+    {
+      "type": "composition",
+      "id": "9f12-c9b8-4399-838f",
+      "nom": "Mortis Reapers (Scourge of Aqshy)",
+      "factions": [
+        "Ossiarch Bonereapers"
+      ],
+      "faction_ids": [
+        "3521-1b3c-7fd9-838b"
+      ],
+      "universel": false,
+      "champ": "armes",
+      "avant": "Reaper' Blades",
+      "apres": "Reaper's Blades",
+      "modele": "Mortis Reaper"
+    },
+    {
+      "type": "composition",
+      "id": "f9e7-7b02-8660-65f7",
+      "nom": "Wildercorps Hunters",
+      "factions": [
+        "Cities of Sigmar"
+      ],
+      "faction_ids": [
+        "c83a-4a23-6dc5-fb68"
+      ],
+      "universel": false,
+      "champ": "socle",
+      "avant": "25mm",
+      "apres": "28.5mm",
+      "modele": "Trailhound"
+    },
+    {
+      "type": "composition",
+      "id": "f9e7-7b02-8660-65f7",
+      "nom": "Wildercorps Hunters",
+      "factions": [
+        "Cities of Sigmar"
+      ],
+      "faction_ids": [
+        "c83a-4a23-6dc5-fb68"
+      ],
+      "universel": false,
+      "champ": "socle",
+      "avant": "1/11 40mm · 3/11 28.5mm · 2/11 25mm",
+      "apres": "1/11 40mm · 3/11 32mm · 2/11 28.5mm",
+      "modele": "Wildercorps Hunter"
+    },
+    {
       "type": "regimentOptions",
       "id": "3cd3-38d3-26cb-7a17|a566-7135-d418-bc59",
       "nom": "Arch-Warlock",
