@@ -11,48 +11,6 @@
   "evenements": [
     {
       "type": "rules",
-      "id": "3521-1b3c-7fd9-838b|artefact|Relics of the Empire|Shard of the Necris",
-      "nom": "Shard of the Necris",
-      "factions": [
-        "Ossiarch Bonereapers"
-      ],
-      "faction_ids": [
-        "3521-1b3c-7fd9-838b"
-      ],
-      "universel": false,
-      "champ": "profil renommé",
-      "avant": {
-        "nom": "Shard of the Necris",
-        "timing": "",
-        "declare": "",
-        "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4 and this unit did not charge in the same turn, the attack fails and the attack sequence ends.",
-        "keywords": "",
-        "used_by": "",
-        "couleur": "Green",
-        "casting_value": "",
-        "faction_id": "3521-1b3c-7fd9-838b",
-        "categorie": "artefact",
-        "sous_categorie": "Relics of the Empire",
-        "points": 0
-      },
-      "apres": {
-        "nom": "Shard of the Necris",
-        "timing": "",
-        "declare": "",
-        "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4 and this unit did not charge in the same turn, the attack fails and the attack sequence ends.",
-        "keywords": "",
-        "used_by": "",
-        "couleur": "Green",
-        "casting_value": "",
-        "faction_id": "3521-1b3c-7fd9-838b",
-        "categorie": "artefact",
-        "sous_categorie": "Relics of the Empire",
-        "points": 0
-      },
-      "source_profil": "5343-c059-de41-f307"
-    },
-    {
-      "type": "rules",
       "id": "c580-f07a-aa35-f79f|artefact|Infernal Treasures|The Conquerer's Crown",
       "nom": "The Conqueror's Crown",
       "factions": [
@@ -146,7 +104,7 @@
         "7e0b-8a19-260-5b58"
       ],
       "universel": false,
-      "champ": "profil renommé",
+      "champ": "profil actualisé",
       "avant": {
         "nom": "Dancing Mystiflies",
         "timing": "Reaction: Opponent declared a ^^**Spell**^^ ability for a unit within 30\" of this unit",
@@ -175,7 +133,9 @@
         "sous_categorie": "Relics of Nature",
         "points": 0
       },
-      "source_profil": "5a9b-9618-4c4a-ffde"
+      "source_profil": "5a9b-9618-4c4a-ffde",
+      "nom_source_provisoire": "Dancing Mystflies",
+      "source_nom_officiel": "https://assets.warhammer-community.com/eng_aos_battle_profiles_and_rules_updates_december_2026_profiles-3w1uzxhjsl-2dxdlebyik.pdf"
     },
     {
       "type": "rules",
