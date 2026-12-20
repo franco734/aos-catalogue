@@ -600,20 +600,6 @@
           "profil_type": "Ability (Activated)"
         },
         {
-          "id": "aos-2026-12-5cec2941db908d38b325",
-          "nom": "Gaunt Summoner on Disc of Tzeentch",
-          "type": "abilities",
-          "champ": "effet",
-          "factions": [
-            "Disciples of Tzeentch"
-          ],
-          "universel": false,
-          "avant": "Enemy units cannot end a charge move within 1/2\" of a friendly Argent Shard that is wholly within 12\" of this unit and was set up on the battlefield in the same turn.",
-          "apres": "Any number of friendly Argent Shards can use the 'Sorcerous Duplication' ability in the same phase.",
-          "profil_nom": "Masters of the Silver Towers",
-          "profil_type": "Ability (Passive)"
-        },
-        {
           "id": "aos-2026-12-8c20c3ee0cc63818abbd",
           "nom": "Magister on Disc of Tzeentch",
           "type": "abilities",
@@ -1036,20 +1022,6 @@
           "profil_type": "Ability (Passive)"
         },
         {
-          "id": "aos-2026-12-fe7e0fc38d10a9b73f84",
-          "nom": "Loonboss on Giant Cave Squig",
-          "type": "abilities",
-          "champ": "effet",
-          "factions": [
-            "Gloomspite Gitz"
-          ],
-          "universel": false,
-          "avant": "Pick a friendly non-Hero Moonclan Cavalry unit that has not used a Fight ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a Fight ability immediately after the Fight ability used by this unit has been resolved.",
-          "apres": "Pick a friendly non-Hero Moonclan Cavalry unit that has not used a Fight ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a Fight ability immediately after the Fight ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target's combat attacks for the rest of the turn.",
-          "profil_nom": "Let's Get Bouncin'!",
-          "profil_type": "Ability (Activated)"
-        },
-        {
           "id": "aos-2026-12-caf23a68e6077670771a",
           "nom": "Chronomantic Cogs (Scourge of Aqshy)",
           "type": "abilities",
@@ -1059,22 +1031,6 @@
           "avant": null,
           "apres": "Nom : Mechanisms of Time\nType : Ability (Activated)\nMoment : Once Per Turn (Army), Your Hero Phase\nEffet : Pick a friendly Wizard within 6\" of this Manifestation to be the fulcrum, then remove this Manifestation from the battlefield and set it up within 6\" of the fulcrum. Then, pick 1 of the following effects:\n*Increase Time Flow*: Until the start of your next turn, add 2 to run rolls and add 1 to charge rolls for units (friendly and enemy) while they are wholly within 12\" of this Manifestation.\n*Decrease Time Flow*: Until the start of your next turn, subtract 1 from hit rolls for attacks that target the fulcrum while it is wholly within 12\" of this Manifestation.",
           "profil_nom": "Mechanisms of Time",
-          "profil_type": "Ability (Activated)"
-        },
-        {
-          "id": "aos-2026-12-f89b039e432ad5ae2237",
-          "nom": "Boss-stompers",
-          "type": "abilities",
-          "champ": "timing",
-          "factions": [
-            "Sons of Behemat"
-          ],
-          "universel": false,
-          "avant": "Once Per Turn (Army), Reaction: You declared a Fight ability for this unit in the enemy combat phase",
-          "apres": "Once Per Turn (Army), Reaction: You declared a Fight ability for this unit",
-          "extrait_avant": "…ability for this unit in the enemy combat phase",
-          "extrait_apres": "…ability for this unit",
-          "profil_nom": "Quit Hogging Da Fun!",
           "profil_type": "Ability (Activated)"
         },
         {
@@ -1282,20 +1238,6 @@
           "profil_type": "Ability (Activated)"
         },
         {
-          "id": "aos-2026-12-744cb1bdadfb4553226f",
-          "nom": "High Gladiatrix",
-          "type": "abilities",
-          "champ": "timing",
-          "factions": [
-            "Daughters of Khaine"
-          ],
-          "universel": false,
-          "avant": "Once Per Turn (Army), Your Hero Phase",
-          "apres": "Once Per Turn (Army), Your Combat Phase",
-          "profil_nom": "Paragon of Slaughter",
-          "profil_type": "Ability (Activated)"
-        },
-        {
           "id": "aos-2026-12-c4f27111641c7ccfc9aa",
           "nom": "Soulsnare Shackles (Scourge of Aqshy)",
           "type": "abilities",
@@ -1379,52 +1321,6 @@
           "avant": "Roll a D3 for each enemy unit within 6\" of this Manifestation. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has Strike-last for the rest of the turn.",
           "apres": "Roll a D3 for each enemy unit within 6\" of this Manifestation. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has Strike-last for the rest of the turn.",
           "profil_nom": "Turn to Stone",
-          "profil_type": "Ability (Activated)"
-        },
-        {
-          "id": "aos-2026-12-0353a04c7bfdb7ec766e",
-          "nom": "Askurgan Trueblades",
-          "type": "abilities",
-          "champ": "declare",
-          "factions": [
-            "Soulblight Gravelords"
-          ],
-          "universel": false,
-          "avant": "Pick an enemy unit in combat with this unit's Curseblood to be the target.",
-          "apres": "Pick an enemy unit in combat with this unit to be the target.",
-          "extrait_avant": "…combat with this unit's Curseblood to be the target.",
-          "extrait_apres": "…combat with this unit to be the target.",
-          "profil_nom": "Gut-wrenching Howl",
-          "profil_type": "Ability (Activated)"
-        },
-        {
-          "id": "aos-2026-12-79dbd96a03d760dbc7c6",
-          "nom": "Askurgan Trueblades",
-          "type": "abilities",
-          "champ": "effet",
-          "factions": [
-            "Soulblight Gravelords"
-          ],
-          "universel": false,
-          "avant": "Roll a dice. On a 4+, the target has Strike-Last for the rest of the turn.",
-          "apres": "Roll a dice. Add 1 to the roll for each Curseblood in this unit. On a 4+, the target has Strike-last for the rest of the turn.",
-          "profil_nom": "Gut-wrenching Howl",
-          "profil_type": "Ability (Activated)"
-        },
-        {
-          "id": "aos-2026-12-933758d211c4697e1f9b",
-          "nom": "Askurgan Trueblades",
-          "type": "abilities",
-          "champ": "timing",
-          "factions": [
-            "Soulblight Gravelords"
-          ],
-          "universel": false,
-          "avant": "Any Combat Phase",
-          "apres": "Once Per Turn (Army), Any Combat Phase",
-          "extrait_avant": "Any Combat Phase",
-          "extrait_apres": "Once Per Turn (Army), Any Combat Phase",
-          "profil_nom": "Gut-wrenching Howl",
           "profil_type": "Ability (Activated)"
         },
         {
@@ -1784,22 +1680,6 @@
           "profil_type": "Ability (Passive)"
         },
         {
-          "id": "aos-2026-12-6c3b93554ebb9dcf8533",
-          "nom": "Marrowscroll Herald",
-          "type": "abilities",
-          "champ": "effet",
-          "factions": [
-            "Flesh-eater Courts"
-          ],
-          "universel": false,
-          "avant": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a Spell or Prayer ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, Spell ability or Prayer ability.",
-          "apres": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a Spell or Prayer ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, Spell ability or Prayer ability. This unit can use this ability even if it has been destroyed.",
-          "extrait_avant": "…or Prayer ability.",
-          "extrait_apres": "…or Prayer ability. This unit can use this ability even if it has been destroyed.",
-          "profil_nom": "Infected",
-          "profil_type": "Ability (Activated)"
-        },
-        {
           "id": "aos-2026-12-c5fcba11ea67f50d0f13",
           "nom": "Abhorrant Archregent",
           "type": "abilities",
@@ -2014,20 +1894,6 @@
           "profil_type": "Ability (Prayer)"
         },
         {
-          "id": "aos-2026-12-59a6f4210f82583a3963",
-          "nom": "Gaunt Summoner",
-          "type": "abilities",
-          "champ": "effet",
-          "factions": [
-            "Disciples of Tzeentch"
-          ],
-          "universel": false,
-          "avant": "Enemy units cannot end a charge move within 1/2\" of a friendly Argent Shard that is wholly within 12\" of this unit and was set up on the battlefield in the same turn.",
-          "apres": "Any number of friendly Argent Shards can use the 'Sorcerous Duplication' ability in the same phase.",
-          "profil_nom": "Masters of the Silver Towers",
-          "profil_type": "Ability (Passive)"
-        },
-        {
           "id": "aos-2026-12-21f1c70a74c81e73d373",
           "nom": "Suffocating Gravetide (Scourge of Aqshy)",
           "type": "abilities",
@@ -2177,32 +2043,6 @@
           "extrait_apres": "…ability if there are any friendly Ossiarch Bonereapers Heroes…"
         },
         {
-          "id": "aos-2026-12-fbd9ae011338788e04bd",
-          "nom": "Elongated Tibias",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Ossiarch Bonereapers"
-          ],
-          "universel": false,
-          "avant": "Add 1 to charge rolls for this unit.",
-          "apres": "You can re-roll charge rolls for this unit.",
-          "categorie": "other_enhancement"
-        },
-        {
-          "id": "aos-2026-12-ed399be6fe0180d1f5c0",
-          "nom": "Utterly Unquestioning",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Ossiarch Bonereapers"
-          ],
-          "universel": false,
-          "avant": "Each time this unit uses a Relentless Discipline ability, roll a dice as a reaction. On a 5+, subtract 1 from the number of relentless discipline points that must be spent to use that ability.",
-          "apres": "The first time each battle round this unit uses a Relentless Discipline ability, no relentless discipline points are spent.",
-          "categorie": "other_enhancement"
-        },
-        {
           "id": "aos-2026-12-8cfab56200d3acb20e7d",
           "nom": "Skulls for the Skull Throne",
           "type": "rules",
@@ -2242,19 +2082,6 @@
           "avant": "Subtract 5 from the targets' control scores until the start of your next turn.",
           "apres": "Subtract 5 from each targets' control score for the rest of the turn.",
           "categorie": "artefact"
-        },
-        {
-          "id": "aos-2026-12-3ac6786008d9eeff127c",
-          "nom": "Filth-laden Daemonic Blooms",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Maggotkin of Nurgle"
-          ],
-          "universel": false,
-          "avant": "Each time you make a run roll for a friendly non-Monster Maggotkin of Nurgle Daemon unit, you can change that roll to a 4.",
-          "apres": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
-          "categorie": "battle_formation"
         },
         {
           "id": "aos-2026-12-e2c70519b66c085f887a",
@@ -2298,19 +2125,6 @@
           "extrait_apres": "Purple"
         },
         {
-          "id": "aos-2026-12-f8bd4f80a0003dc2a3f6",
-          "nom": "Denizens of the Garden",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Maggotkin of Nurgle"
-          ],
-          "universel": false,
-          "avant": "Companion weapons used by friendly Maggotkin of Nurgle units have Crit (2 Hits).",
-          "apres": "Pick a friendly Maggotkin of Nurgle Cavalry or Beast unit to be frolicking. After that 'Power Through' command has been resolved, the frolicking unit can immediately use the 'Power Through' command without any command points being spent. When it does so, the target of that command does not have to have a lower Health characteristic.",
-          "categorie": "battle_formation"
-        },
-        {
           "id": "aos-2026-12-6f8a318d40333d2bb85a",
           "nom": "Denizens of the Garden",
           "type": "rules",
@@ -2334,19 +2148,6 @@
           "universel": false,
           "avant": "",
           "apres": "Pick a Diseased enemy unit that is in combat with both a friendly Rotbringers unit and a friendly Maggotkin of Nurgle Daemon unit to be the target.",
-          "categorie": "battle_formation"
-        },
-        {
-          "id": "aos-2026-12-907a7f7bee50a09257d1",
-          "nom": "Vectors of Contagion",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Maggotkin of Nurgle"
-          ],
-          "universel": false,
-          "avant": "Add 5 to the control scores of friendly non-Hero Rotbringers units while they are wholly within 12\" of any friendly Maggotkin of Nurgle Daemon units.",
-          "apres": "For the rest of the turn, the target has a maximum control score of 1.",
           "categorie": "battle_formation"
         },
         {
@@ -2406,21 +2207,6 @@
           "categorie": "prayer_lore",
           "extrait_avant": "…chanting roll was 10+, subtract 1 from the number…",
           "extrait_apres": "…chanting roll was 10+, until the start of your next turn, subtract 1 from the number…"
-        },
-        {
-          "id": "aos-2026-12-b02fd84a4ba883a1af4c",
-          "nom": "Glamourweave",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Sylvaneth"
-          ],
-          "universel": false,
-          "avant": "Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
-          "apres": "Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
-          "categorie": "artefact",
-          "extrait_avant": "Each phase, you can re-roll 1 hit roll,…",
-          "extrait_apres": "Each turn, you can re-roll 1 hit roll,…"
         },
         {
           "id": "aos-2026-12-2e1a273482440e51fe6e",
@@ -2522,19 +2308,6 @@
           "categorie": "prayer_lore"
         },
         {
-          "id": "aos-2026-12-1affc741db5d0acb94f1",
-          "nom": "Grub's Up, Mateys!",
-          "type": "rules",
-          "champ": "declare",
-          "factions": [
-            "Ogor Mawtribes"
-          ],
-          "universel": false,
-          "avant": "Pick each friendly Ogor Mawtribes unit that has used the 'Eat 'Em Alive' ability this battle to be the targets.",
-          "apres": "Pick each friendly Ogor Mawtribes unit that has used the 'Eat 'Em Alive' ability this turn to be the targets.",
-          "categorie": "battle_formation"
-        },
-        {
           "id": "aos-2026-12-2d869a1e436241bb8110",
           "nom": "Glitzy Bitz Rolla",
           "type": "rules",
@@ -2606,19 +2379,6 @@
           "categorie": "battle_trait"
         },
         {
-          "id": "aos-2026-12-2901e847d8a3f2733504",
-          "nom": "Darkflame Pendant",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Slaves to Darkness"
-          ],
-          "universel": false,
-          "avant": "Weapons used for attacks that target this unit have a maximum Damage characteristic of 1.",
-          "apres": "Subtract 1 from the Damage characteristic of weapons used for attacks that target this unit.",
-          "categorie": "artefact"
-        },
-        {
           "id": "aos-2026-12-e528ab4cae9c7b894434",
           "nom": "You Will Serve!",
           "type": "rules",
@@ -2649,19 +2409,6 @@
           "extrait_apres": "Once Per Turn (Army), Any Combat…"
         },
         {
-          "id": "aos-2026-12-f85e08c123b2a05ce288",
-          "nom": "Twin Tides",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Idoneth Deepkin"
-          ],
-          "universel": false,
-          "avant": "Pick a visible friendly Namarti unit that has not used an Attack ability this phase to be the target.\n• If this unit used a Shoot ability, immediately after the Shoot ability used by this unit has been resolved, the target can be picked to use a Shoot ability as if it were your shooting phase.\n• If this unit used a Fight ability, immediately after the Fight ability used by this unit has been resolved, the target can be picked to use a Fight ability. If the target does so, for the rest of the phase, add 1 to the Attacks characteristic of its weapons but all of its attacks must target enemy units that had any damage points allocated to it this phase by this unit's attacks.",
-          "apres": "Immediately after that Attack ability has been resolved, pick a visible friendly Namarti unit wholly within 12\" of that Akhelian unit that has not used an Attack ability this phase to be the target.\n• If this unit used a Shoot ability, the target can be picked to use a Shoot ability as if it were your shooting phase.\n• If this unit used a Fight ability, the target can be picked to use a Fight ability.\nIf the target does so, for the rest of the phase, add 1 to the Attacks characteristic of its weapons but all of its attacks must target enemy units that were targeted by that Akhelian unit's attacks this phase.",
-          "categorie": "battle_trait"
-        },
-        {
           "id": "aos-2026-12-fd519f1d2beb0d8b7bc5",
           "nom": "Twin Tides",
           "type": "rules",
@@ -2690,32 +2437,6 @@
           "extrait_apres": "…Incarnate of the Deep on the battlefield, pick…"
         },
         {
-          "id": "aos-2026-12-29d4c4c163cf25cfa0fd",
-          "nom": "Tide of Bones and Blades",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Soulblight Gravelords"
-          ],
-          "universel": false,
-          "avant": "Add 1 to the Rend characteristic of melee weapons used by friendly Deathrattle units that charged in the same turn for attacks that target a unit that has fewer models than the attacking unit.",
-          "apres": "Attacks made by friendly Deathrattle units that charged in the same turn score critical hits on unmodified hit rolls of 5+ if those attacks target an enemy unit in combat with another friendly Deathrattle unit that charged in the same turn.",
-          "categorie": "battle_formation"
-        },
-        {
-          "id": "aos-2026-12-fb03842d47351f3216a2",
-          "nom": "Horror Unending",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Soulblight Gravelords"
-          ],
-          "universel": false,
-          "avant": "You can pick 1 additional target when using the 'Deathly Invocation' ability.",
-          "apres": "For the rest of the turn, each time a friendly unit is picked to be the target of the 'Deathly Invocation' ability, return a slain model to that unit (in addition to any returned by that ability). If that unit has a Health characteristic of 1, return D3 slain models to it instead.",
-          "categorie": "battle_formation"
-        },
-        {
           "id": "aos-2026-12-177fcb28f2969bb27732",
           "nom": "Horror Unending",
           "type": "rules",
@@ -2729,81 +2450,6 @@
           "categorie": "battle_formation",
           "extrait_avant": "",
           "extrait_apres": "Once Per Turn (Army), Your Hero Phase"
-        },
-        {
-          "id": "aos-2026-12-9d2585356f794f447627",
-          "nom": "Immortal Ego",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Soulblight Gravelords"
-          ],
-          "universel": false,
-          "avant": "Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
-          "apres": "Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
-          "categorie": "heroic_trait",
-          "extrait_avant": "Each phase, you can re-roll 1 hit roll,…",
-          "extrait_apres": "Each turn, you can re-roll 1 hit roll,…"
-        },
-        {
-          "id": "aos-2026-12-6444428f6e84288576c2",
-          "nom": "Argy Bargy",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Sons of Behemat"
-          ],
-          "universel": false,
-          "avant": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is building momentum, it is no longer building momentum and is getting ready for the rest of the turn instead.\n• For the rest of the turn, each time the target makes a pile-in move, add 3\" to the distance it can move.",
-          "apres": "Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is building momentum, it is no longer building momentum and is getting ready for the rest of the turn instead.\n• For the rest of the turn, each time the target makes a pile-in move, add 3\" to the distance it can move.",
-          "categorie": "battle_trait",
-          "extrait_avant": "Roll a dice. If the roll is lower than…",
-          "extrait_apres": "Roll a dice and add the current battle round number to it. If the roll is lower than…"
-        },
-        {
-          "id": "aos-2026-12-3e655f4f4be605d0c3c6",
-          "nom": "Take a Run at It",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Sons of Behemat"
-          ],
-          "universel": false,
-          "avant": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• The target is building momentum for the rest of the turn.\n• If the target is within 3\" of a battlefield edge, remove it from the battlefield and set it up in reserve beyond the horizon.\n• For the rest of the phase, the target can pass through enemy models and terrain features when using Move abilities as if it had Fly.",
-          "apres": "Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• The target is building momentum for the rest of the turn.\n• If the target is within 3\" of a battlefield edge, remove it from the battlefield and set it up in reserve beyond the horizon.\n• For the rest of the phase, the target can pass through enemy models and terrain features when using Move abilities as if it had Fly.",
-          "categorie": "battle_trait",
-          "extrait_avant": "Roll a dice. If the roll is lower than…",
-          "extrait_apres": "Roll a dice and add the current battle round number to it. If the roll is lower than…"
-        },
-        {
-          "id": "aos-2026-12-34f83916e99e2e09ab94",
-          "nom": "The Big One",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Sons of Behemat"
-          ],
-          "universel": false,
-          "avant": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is prepping the big one, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer prepping the big one. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.",
-          "apres": "Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is prepping the big one, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer prepping the big one. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.",
-          "categorie": "battle_trait",
-          "extrait_avant": "Roll a dice. If the roll is lower than…",
-          "extrait_apres": "Roll a dice and add the current battle round number to it. If the roll is lower than…"
-        },
-        {
-          "id": "aos-2026-12-a9a81d45e1ca30eecc2c",
-          "nom": "Rock Bottom",
-          "type": "rules",
-          "champ": "effect",
-          "factions": [
-            "Sons of Behemat"
-          ],
-          "universel": false,
-          "avant": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn:\n• Ignore the effects of the 'Battle Damaged' ability on each target.\n• Each target has Ward (6+).",
-          "apres": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn:\n• Ignore the effects of the 'Battle Damaged' ability on each target.\n• Each target has Ward (5+).",
-          "categorie": "prayer_lore",
-          "extrait_avant": "…Each target has Ward (6+).",
-          "extrait_apres": "…Each target has Ward (5+)."
         },
         {
           "id": "aos-2026-12-1e8b0739690a739e0788",
@@ -7968,6 +7614,360 @@
           "avant": "770",
           "apres": "720",
           "ecart_points": -50
+        },
+        {
+          "id": "aos-2026-12-5cec2941db908d38b325",
+          "nom": "Gaunt Summoner on Disc of Tzeentch",
+          "type": "abilities",
+          "champ": "effet",
+          "factions": [
+            "Disciples of Tzeentch"
+          ],
+          "universel": false,
+          "avant": "Enemy units cannot end a charge move within 1/2\" of a friendly Argent Shard that is wholly within 12\" of this unit and was set up on the battlefield in the same turn.",
+          "apres": "Any number of friendly Argent Shards can use the 'Sorcerous Duplication' ability in the same phase.",
+          "profil_nom": "Masters of the Silver Towers",
+          "profil_type": "Ability (Passive)"
+        },
+        {
+          "id": "aos-2026-12-fe7e0fc38d10a9b73f84",
+          "nom": "Loonboss on Giant Cave Squig",
+          "type": "abilities",
+          "champ": "effet",
+          "factions": [
+            "Gloomspite Gitz"
+          ],
+          "universel": false,
+          "avant": "Pick a friendly non-Hero Moonclan Cavalry unit that has not used a Fight ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a Fight ability immediately after the Fight ability used by this unit has been resolved.",
+          "apres": "Pick a friendly non-Hero Moonclan Cavalry unit that has not used a Fight ability this turn and is within this unit's combat range to be the target. The target\ncan be picked to use a Fight ability immediately after the Fight ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target's combat attacks for the rest of the turn.",
+          "profil_nom": "Let's Get Bouncin'!",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-f89b039e432ad5ae2237",
+          "nom": "Boss-stompers",
+          "type": "abilities",
+          "champ": "timing",
+          "factions": [
+            "Sons of Behemat"
+          ],
+          "universel": false,
+          "avant": "Once Per Turn (Army), Reaction: You declared a Fight ability for this unit in the enemy combat phase",
+          "apres": "Once Per Turn (Army), Reaction: You declared a Fight ability for this unit",
+          "extrait_avant": "…ability for this unit in the enemy combat phase",
+          "extrait_apres": "…ability for this unit",
+          "profil_nom": "Quit Hogging Da Fun!",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-744cb1bdadfb4553226f",
+          "nom": "High Gladiatrix",
+          "type": "abilities",
+          "champ": "timing",
+          "factions": [
+            "Daughters of Khaine"
+          ],
+          "universel": false,
+          "avant": "Once Per Turn (Army), Your Hero Phase",
+          "apres": "Once Per Turn (Army), Your Combat Phase",
+          "profil_nom": "Paragon of Slaughter",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-0353a04c7bfdb7ec766e",
+          "nom": "Askurgan Trueblades",
+          "type": "abilities",
+          "champ": "declare",
+          "factions": [
+            "Soulblight Gravelords"
+          ],
+          "universel": false,
+          "avant": "Pick an enemy unit in combat with this unit's Curseblood to be the target.",
+          "apres": "Pick an enemy unit in combat with this unit to be the target.",
+          "extrait_avant": "…combat with this unit's Curseblood to be the target.",
+          "extrait_apres": "…combat with this unit to be the target.",
+          "profil_nom": "Gut-wrenching Howl",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-79dbd96a03d760dbc7c6",
+          "nom": "Askurgan Trueblades",
+          "type": "abilities",
+          "champ": "effet",
+          "factions": [
+            "Soulblight Gravelords"
+          ],
+          "universel": false,
+          "avant": "Roll a dice. On a 4+, the target has Strike-Last for the rest of the turn.",
+          "apres": "Roll a dice. Add 1 to the roll for each Curseblood in this unit. On a 4+, the target has Strike-last for the rest of the turn.",
+          "profil_nom": "Gut-wrenching Howl",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-933758d211c4697e1f9b",
+          "nom": "Askurgan Trueblades",
+          "type": "abilities",
+          "champ": "timing",
+          "factions": [
+            "Soulblight Gravelords"
+          ],
+          "universel": false,
+          "avant": "Any Combat Phase",
+          "apres": "Once Per Turn (Army), Any Combat Phase",
+          "extrait_avant": "Any Combat Phase",
+          "extrait_apres": "Once Per Turn (Army), Any Combat Phase",
+          "profil_nom": "Gut-wrenching Howl",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-6c3b93554ebb9dcf8533",
+          "nom": "Marrowscroll Herald",
+          "type": "abilities",
+          "champ": "effet",
+          "factions": [
+            "Flesh-eater Courts"
+          ],
+          "universel": false,
+          "avant": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a Spell or Prayer ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, Spell ability or Prayer ability.",
+          "apres": "Roll a dice. On a 5+:\n• If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n• If they declared a Spell or Prayer ability, that spell or prayer fails.\nThis reaction can be used more than once per phase but only once per command, Spell ability or Prayer ability. This unit can use this ability even if it has been destroyed.",
+          "extrait_avant": "…or Prayer ability.",
+          "extrait_apres": "…or Prayer ability. This unit can use this ability even if it has been destroyed.",
+          "profil_nom": "Infected",
+          "profil_type": "Ability (Activated)"
+        },
+        {
+          "id": "aos-2026-12-59a6f4210f82583a3963",
+          "nom": "Gaunt Summoner",
+          "type": "abilities",
+          "champ": "effet",
+          "factions": [
+            "Disciples of Tzeentch"
+          ],
+          "universel": false,
+          "avant": "Enemy units cannot end a charge move within 1/2\" of a friendly Argent Shard that is wholly within 12\" of this unit and was set up on the battlefield in the same turn.",
+          "apres": "Any number of friendly Argent Shards can use the 'Sorcerous Duplication' ability in the same phase.",
+          "profil_nom": "Masters of the Silver Towers",
+          "profil_type": "Ability (Passive)"
+        },
+        {
+          "id": "aos-2026-12-fbd9ae011338788e04bd",
+          "nom": "Elongated Tibias",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Ossiarch Bonereapers"
+          ],
+          "universel": false,
+          "avant": "Add 1 to charge rolls for this unit.",
+          "apres": "You can re-roll charge rolls for this unit.",
+          "categorie": "other_enhancement"
+        },
+        {
+          "id": "aos-2026-12-ed399be6fe0180d1f5c0",
+          "nom": "Utterly Unquestioning",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Ossiarch Bonereapers"
+          ],
+          "universel": false,
+          "avant": "Each time this unit uses a Relentless Discipline ability, roll a dice as a reaction. On a 5+, subtract 1 from the number of relentless discipline points that must be spent to use that ability.",
+          "apres": "The first time each battle round this unit uses a Relentless Discipline ability, no relentless discipline points are spent.",
+          "categorie": "other_enhancement"
+        },
+        {
+          "id": "aos-2026-12-3ac6786008d9eeff127c",
+          "nom": "Filth-laden Daemonic Blooms",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Maggotkin of Nurgle"
+          ],
+          "universel": false,
+          "avant": "Each time you make a run roll for a friendly non-Monster Maggotkin of Nurgle Daemon unit, you can change that roll to a 4.",
+          "apres": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
+          "categorie": "battle_formation"
+        },
+        {
+          "id": "aos-2026-12-f8bd4f80a0003dc2a3f6",
+          "nom": "Denizens of the Garden",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Maggotkin of Nurgle"
+          ],
+          "universel": false,
+          "avant": "Companion weapons used by friendly Maggotkin of Nurgle units have Crit (2 Hits).",
+          "apres": "Pick a friendly Maggotkin of Nurgle Cavalry or Beast unit to be frolicking. After that 'Power Through' command has been resolved, the frolicking unit can immediately use the 'Power Through' command without any command points being spent. When it does so, the target of that command does not have to have a lower Health characteristic.",
+          "categorie": "battle_formation"
+        },
+        {
+          "id": "aos-2026-12-907a7f7bee50a09257d1",
+          "nom": "Vectors of Contagion",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Maggotkin of Nurgle"
+          ],
+          "universel": false,
+          "avant": "Add 5 to the control scores of friendly non-Hero Rotbringers units while they are wholly within 12\" of any friendly Maggotkin of Nurgle Daemon units.",
+          "apres": "For the rest of the turn, the target has a maximum control score of 1.",
+          "categorie": "battle_formation"
+        },
+        {
+          "id": "aos-2026-12-b02fd84a4ba883a1af4c",
+          "nom": "Glamourweave",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Sylvaneth"
+          ],
+          "universel": false,
+          "avant": "Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
+          "apres": "Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
+          "categorie": "artefact",
+          "extrait_avant": "Each phase, you can re-roll 1 hit roll,…",
+          "extrait_apres": "Each turn, you can re-roll 1 hit roll,…"
+        },
+        {
+          "id": "aos-2026-12-1affc741db5d0acb94f1",
+          "nom": "Grub's Up, Mateys!",
+          "type": "rules",
+          "champ": "declare",
+          "factions": [
+            "Ogor Mawtribes"
+          ],
+          "universel": false,
+          "avant": "Pick each friendly Ogor Mawtribes unit that has used the 'Eat 'Em Alive' ability this battle to be the targets.",
+          "apres": "Pick each friendly Ogor Mawtribes unit that has used the 'Eat 'Em Alive' ability this turn to be the targets.",
+          "categorie": "battle_formation"
+        },
+        {
+          "id": "aos-2026-12-2901e847d8a3f2733504",
+          "nom": "Darkflame Pendant",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Slaves to Darkness"
+          ],
+          "universel": false,
+          "avant": "Weapons used for attacks that target this unit have a maximum Damage characteristic of 1.",
+          "apres": "Subtract 1 from the Damage characteristic of weapons used for attacks that target this unit.",
+          "categorie": "artefact"
+        },
+        {
+          "id": "aos-2026-12-f85e08c123b2a05ce288",
+          "nom": "Twin Tides",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Idoneth Deepkin"
+          ],
+          "universel": false,
+          "avant": "Pick a visible friendly Namarti unit that has not used an Attack ability this phase to be the target.\n• If this unit used a Shoot ability, immediately after the Shoot ability used by this unit has been resolved, the target can be picked to use a Shoot ability as if it were your shooting phase.\n• If this unit used a Fight ability, immediately after the Fight ability used by this unit has been resolved, the target can be picked to use a Fight ability. If the target does so, for the rest of the phase, add 1 to the Attacks characteristic of its weapons but all of its attacks must target enemy units that had any damage points allocated to it this phase by this unit's attacks.",
+          "apres": "Immediately after that Attack ability has been resolved, pick a visible friendly Namarti unit wholly within 12\" of that Akhelian unit that has not used an Attack ability this phase to be the target.\n• If this unit used a Shoot ability, the target can be picked to use a Shoot ability as if it were your shooting phase.\n• If this unit used a Fight ability, the target can be picked to use a Fight ability.\nIf the target does so, for the rest of the phase, add 1 to the Attacks characteristic of its weapons but all of its attacks must target enemy units that were targeted by that Akhelian unit's attacks this phase.",
+          "categorie": "battle_trait"
+        },
+        {
+          "id": "aos-2026-12-29d4c4c163cf25cfa0fd",
+          "nom": "Tide of Bones and Blades",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Soulblight Gravelords"
+          ],
+          "universel": false,
+          "avant": "Add 1 to the Rend characteristic of melee weapons used by friendly Deathrattle units that charged in the same turn for attacks that target a unit that has fewer models than the attacking unit.",
+          "apres": "Attacks made by friendly Deathrattle units that charged in the same turn score critical hits on unmodified hit rolls of 5+ if those attacks target an enemy unit in combat with another friendly Deathrattle unit that charged in the same turn.",
+          "categorie": "battle_formation"
+        },
+        {
+          "id": "aos-2026-12-fb03842d47351f3216a2",
+          "nom": "Horror Unending",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Soulblight Gravelords"
+          ],
+          "universel": false,
+          "avant": "You can pick 1 additional target when using the 'Deathly Invocation' ability.",
+          "apres": "For the rest of the turn, each time a friendly unit is picked to be the target of the 'Deathly Invocation' ability, return a slain model to that unit (in addition to any returned by that ability). If that unit has a Health characteristic of 1, return D3 slain models to it instead.",
+          "categorie": "battle_formation"
+        },
+        {
+          "id": "aos-2026-12-9d2585356f794f447627",
+          "nom": "Immortal Ego",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Soulblight Gravelords"
+          ],
+          "universel": false,
+          "avant": "Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
+          "apres": "Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.",
+          "categorie": "heroic_trait",
+          "extrait_avant": "Each phase, you can re-roll 1 hit roll,…",
+          "extrait_apres": "Each turn, you can re-roll 1 hit roll,…"
+        },
+        {
+          "id": "aos-2026-12-6444428f6e84288576c2",
+          "nom": "Argy Bargy",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Sons of Behemat"
+          ],
+          "universel": false,
+          "avant": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is building momentum, it is no longer building momentum and is getting ready for the rest of the turn instead.\n• For the rest of the turn, each time the target makes a pile-in move, add 3\" to the distance it can move.",
+          "apres": "Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is building momentum, it is no longer building momentum and is getting ready for the rest of the turn instead.\n• For the rest of the turn, each time the target makes a pile-in move, add 3\" to the distance it can move.",
+          "categorie": "battle_trait",
+          "extrait_avant": "Roll a dice. If the roll is lower than…",
+          "extrait_apres": "Roll a dice and add the current battle round number to it. If the roll is lower than…"
+        },
+        {
+          "id": "aos-2026-12-3e655f4f4be605d0c3c6",
+          "nom": "Take a Run at It",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Sons of Behemat"
+          ],
+          "universel": false,
+          "avant": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• The target is building momentum for the rest of the turn.\n• If the target is within 3\" of a battlefield edge, remove it from the battlefield and set it up in reserve beyond the horizon.\n• For the rest of the phase, the target can pass through enemy models and terrain features when using Move abilities as if it had Fly.",
+          "apres": "Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• The target is building momentum for the rest of the turn.\n• If the target is within 3\" of a battlefield edge, remove it from the battlefield and set it up in reserve beyond the horizon.\n• For the rest of the phase, the target can pass through enemy models and terrain features when using Move abilities as if it had Fly.",
+          "categorie": "battle_trait",
+          "extrait_avant": "Roll a dice. If the roll is lower than…",
+          "extrait_apres": "Roll a dice and add the current battle round number to it. If the roll is lower than…"
+        },
+        {
+          "id": "aos-2026-12-34f83916e99e2e09ab94",
+          "nom": "The Big One",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Sons of Behemat"
+          ],
+          "universel": false,
+          "avant": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is prepping the big one, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer prepping the big one. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.",
+          "apres": "Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\n• Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\n• If the target is prepping the big one, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer prepping the big one. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.",
+          "categorie": "battle_trait",
+          "extrait_avant": "Roll a dice. If the roll is lower than…",
+          "extrait_apres": "Roll a dice and add the current battle round number to it. If the roll is lower than…"
+        },
+        {
+          "id": "aos-2026-12-a9a81d45e1ca30eecc2c",
+          "nom": "Rock Bottom",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Sons of Behemat"
+          ],
+          "universel": false,
+          "avant": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn:\n• Ignore the effects of the 'Battle Damaged' ability on each target.\n• Each target has Ward (6+).",
+          "apres": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn:\n• Ignore the effects of the 'Battle Damaged' ability on each target.\n• Each target has Ward (5+).",
+          "categorie": "prayer_lore",
+          "extrait_avant": "…Each target has Ward (6+).",
+          "extrait_apres": "…Each target has Ward (5+)."
         }
       ]
     }
