@@ -7970,6 +7970,131 @@
           "ecart_points": -50
         }
       ]
+    },
+    {
+      "id": "aos-2026-12-date-inconnue-correctifs-33bd",
+      "date_publication": null,
+      "titre": "Décembre 2026 — date officielle à confirmer",
+      "source": "https://github.com/opengameproject/aos-data/compare/d54142c29f7fec2f20b1e2b3c9df7348c7a88e79...33bd3444d89dbda2f6fcd5b4710984a67cd73ab4",
+      "source_provisoire": false,
+      "evenements": [
+        {
+          "id": "aos-2026-12-33bd-a26ca97f1a4281c89a98",
+          "nom": "Keeper of Secrets",
+          "type": "units",
+          "champ": "points",
+          "factions": [
+            "Hedonites of Slaanesh"
+          ],
+          "universel": false,
+          "avant": "410",
+          "apres": "400",
+          "ecart_points": -10
+        },
+        {
+          "id": "aos-2026-12-33bd-d8a293e203027c246356",
+          "nom": "Lord-Celestant on Stardrake",
+          "type": "units",
+          "champ": "points",
+          "factions": [
+            "Stormcast Eternals"
+          ],
+          "universel": false,
+          "avant": "450",
+          "apres": "460",
+          "ecart_points": 10
+        },
+        {
+          "id": "aos-2026-12-33bd-955fe305568f1b0c3cd0",
+          "nom": "Ma Maegran, Chooser of the Mighty",
+          "type": "units",
+          "champ": "points",
+          "factions": [
+            "Sons of Behemat"
+          ],
+          "universel": false,
+          "avant": "350",
+          "apres": "340",
+          "ecart_points": -10
+        },
+        {
+          "id": "aos-2026-12-33bd-b195778284eba983425e",
+          "nom": "Dreadlord on Black Dragon",
+          "type": "abilities",
+          "champ": "effet",
+          "factions": [
+            "Cities of Sigmar"
+          ],
+          "universel": false,
+          "avant": "While this unit has 10 or more damage points, the Attacks characteristic of its Black Dragon's Jaws Claws is 4.",
+          "apres": "While this unit has 10 or more damage points, the Attacks characteristic of its Black Dragon's Claws is 4.",
+          "extrait_avant": "…of its Black Dragon's Jaws Claws is 4.",
+          "extrait_apres": "…of its Black Dragon's Claws is 4.",
+          "profil_nom": "Battle Damaged",
+          "profil_type": "Ability (Passive)",
+          "resume_fr": "Battle Damaged réduit à 4 les attaques des griffes après 10 dégâts ; le libellé ambigu est corrigé."
+        },
+        {
+          "id": "aos-2026-12-33bd-309e768c3b0cabeb183c",
+          "nom": "Lord of Space and Time",
+          "type": "rules",
+          "champ": "effect",
+          "factions": [
+            "Seraphon"
+          ],
+          "universel": false,
+          "avant": "This unit gains a number of stored time points equal to the number of targets picked. Then, if this unit has 5 or more stored time points, you can pick up to 3 visible enemy units within 18\" of it. In your opponent's next turn, halve the Move characteristic of those enemy units. If you do so, this unit cannot use this ability again for the rest of the battle.",
+          "apres": "This enhancement can only be given to Slann Starmasters.\n\nThis unit gains a number of stored time points equal to the number of targets picked. Then, if this unit has 5 or more stored time points, you can pick up to 3 visible enemy units within 18\" of it. In your opponent's next turn, halve the Move characteristic of those enemy units. If you do so, this unit cannot use this ability again for the rest of the battle.",
+          "categorie": "heroic_trait",
+          "extrait_avant": "This unit gains a number…",
+          "extrait_apres": "This enhancement can only be given to Slann Starmasters. This unit gains a number…",
+          "resume_fr": "Ce trait héroïque est réservé au Slann Starmaster."
+        },
+        {
+          "id": "aos-2026-12-33bd-ebe1c65dd2797c39563b",
+          "nom": "Smoke and Mirrors",
+          "type": "rules",
+          "champ": "declare",
+          "factions": [
+            "Disciples of Tzeentch"
+          ],
+          "universel": false,
+          "avant": "Pick a friendly non-Monster Disciples of Tzeentch unit that was not set up this turn and was not set up using this ability in the previous turn to be the target, then pick a friendly unit that is masked by illusion to be the substitute.",
+          "apres": "Pick a friendly non-Monster Disciples of Tzeentch unit that was not set up on the battlefield this turn and was not set up on the battlefield using this ability in the previous turn to be the target, then pick a friendly unit that is masked by illusion to be the substitute.",
+          "categorie": "battle_trait",
+          "resume_fr": "La restriction de placement précise que l’unité ne doit pas avoir été placée sur le champ de bataille dans les circonstances indiquées."
+        },
+        {
+          "id": "aos-2026-12-33bd-e528ab4cae9c7b894434",
+          "nom": "You Will Serve!",
+          "type": "rules",
+          "champ": "declare",
+          "factions": [
+            "Slaves to Darkness"
+          ],
+          "universel": false,
+          "avant": "Pick a friendly Daemon Prince to use this ability. Then, pick a visible non-Daemon non-Unique Slaves to Darkness unit that does not have an Ensorcelled Banner wholly within 12\" of this unit to be the target.",
+          "apres": "Pick a friendly Daemon Prince to use this ability. Then, pick a visible friendly non-Daemon non-Unique Slaves to Darkness unit that does not have an Ensorcelled Banner wholly within 12\" of this unit to be the target.",
+          "categorie": "battle_formation",
+          "extrait_avant": "…Then, pick a visible non-Daemon non-Unique Slaves…",
+          "extrait_apres": "…Then, pick a visible friendly non-Daemon non-Unique Slaves…",
+          "resume_fr": "La cible doit être une unité amie éligible."
+        },
+        {
+          "id": "aos-2026-12-33bd-39758c33f0b4b18c2eb1",
+          "nom": "Summon Soulsnare Shackles",
+          "type": "rules",
+          "champ": "declare",
+          "factions": [],
+          "universel": true,
+          "avant": "If there is not a friendly Soulsnare Shackles endless spell on the battlefield, pick a friendly Wizard to cast this spell, then make a casting roll of 2D6.",
+          "apres": "If there is not a friendly Soulsnare Shackles on the battlefield, pick a friendly Wizard to cast this spell, then make a casting roll of 2D6.",
+          "categorie": "manifestation_lore",
+          "extrait_avant": "…Soulsnare Shackles endless spell on the battlefield, pick…",
+          "extrait_apres": "…Soulsnare Shackles on the battlefield, pick…",
+          "resume_fr": "La condition vérifie la présence de Soulsnare Shackles amis sur le champ de bataille."
+        }
+      ]
     }
   ]
 }
